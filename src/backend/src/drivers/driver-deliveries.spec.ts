@@ -69,3 +69,17 @@ it('finaliza ruta cuando todas las entregas fueron procesadas', async () => {
   expect(result.route.estado).toBe('COMPLETADA');
   expect(result.progress.percentage).toBe(100);
 });
+describe('US-024 entrega fallida', () => {
+  it.each(['EN_RUTA', 'EN_PREPARACION', 'PENDIENTE'])('deja el pedido %s en NO_ENTREGADO para reprogramarlo', async estado => {
+    tx.paradaRuta.findUnique.mockResolvedValueOnce({ ...stop, pedido: { ...stop.pedido, estado } });
+    await service.updateDelivery(user, stopId, { estado: 'NO_ENTREGADA', causa: 'Cliente ausente', expected_version: 0 });
+    expect(tx.paradaRuta.updateMany).toHaveBeenCalledWith(expect.objectContaining({ data: expect.objectContaining({ estado_entrega: 'NO_ENTREGADA', causa_no_entrega: 'Cliente ausente' }) }));
+    expect(tx.pedido.update).toHaveBeenCalledWith({ where: { pedido_id: stop.pedido.pedido_id }, data: { estado: 'NO_ENTREGADO' } });
+  });
+
+  it.each(['CANCELADO', 'ENTREGADO'])('no cambia un pedido %s', async estado => {
+    tx.paradaRuta.findUnique.mockResolvedValueOnce({ ...stop, pedido: { ...stop.pedido, estado } });
+    await service.updateDelivery(user, stopId, { estado: 'NO_ENTREGADA', causa: 'Cliente ausente', expected_version: 0 });
+    expect(tx.pedido.update).not.toHaveBeenCalled();
+  });
+});

@@ -64,6 +64,7 @@ export function HistoryOperationDetail({ routeId, onClose, onUnauthorized }: Rea
           <p><strong>Parada {stop.secuencia}</strong> · {stop.direccion ?? `Pedido ${stop.pedido_id}`}</p>
           <p><span className={`status-badge delivery-${stop.estado_entrega.toLowerCase()}`}>{DELIVERY_STATE_LABELS[stop.estado_entrega]}</span>{stop.atendido_en ? ` · Atendida: ${formatDateTime(stop.atendido_en)}` : ''}</p>
           {stop.causa_no_entrega && <p>Causa de no entrega: {stop.causa_no_entrega}</p>}
+          {stop.reprogramacion && <p>Reprogramada (intento {stop.reprogramacion.intento}) para el <time dateTime={stop.reprogramacion.ventana_nueva_inicio}>{formatDateTime(stop.reprogramacion.ventana_nueva_inicio)}</time>{stop.reprogramacion.reprogramado_por ? ` por ${stop.reprogramacion.reprogramado_por}` : ''}</p>}
           {stop.incidencias.length > 0 && <ul className="delivery-incidents-list" aria-label={`Incidencias de la parada ${stop.secuencia}`}>{stop.incidencias.map(incident => <li key={incident.incidencia_id}>
             <strong>{INCIDENT_TYPE_LABELS[incident.tipo as IncidentType] ?? incident.tipo}</strong> · <time dateTime={incident.registrado_en}>{formatDateTime(incident.registrado_en)}</time>
             <p>{incident.descripcion}</p>

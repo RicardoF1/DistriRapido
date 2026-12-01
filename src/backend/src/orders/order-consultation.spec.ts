@@ -19,11 +19,11 @@ import { RequestOriginGuard } from '../common/request-origin';
 import { configureApp } from '../common/configure-app';
 const id = '10000000-0000-4000-8000-000000000001';
 const order = { pedido_id: id, cliente_id: id, peso_kg: '2.50', volumen_m3: null, descripcion_carga: null, estado: 'PENDIENTE', prioridad: 'ESTANDAR', tipo_producto: 'NO_PERECEDERO', ventana_inicio: new Date('2026-10-02T14:00:00Z'), ventana_fin: new Date('2026-10-02T16:00:00Z'), creado_en: new Date('2026-10-01T12:00:00Z'), cliente: { cliente_id: id, nombre: 'Comercial Mantaro', direccion: 'Av. Giraldez', telefono: null, email: null, referencia: null, latitud: '-12.065', longitud: '-75.204', estado: 'ACTIVO' } };
-const prisma = { pedido: { findMany: jest.fn(), count: jest.fn(), findUnique: jest.fn() }, $transaction: jest.fn() };
+const prisma = { pedido: { findMany: jest.fn(), count: jest.fn(), findUnique: jest.fn() }, paradaRuta: { findFirst: jest.fn() }, $transaction: jest.fn() };
 let service: OrdersService;
 beforeEach(() => {
   jest.clearAllMocks();
-  prisma.pedido.findMany.mockResolvedValue([order]); prisma.pedido.count.mockResolvedValue(1); prisma.pedido.findUnique.mockResolvedValue(order);
+  prisma.pedido.findMany.mockResolvedValue([order]); prisma.pedido.count.mockResolvedValue(1); prisma.pedido.findUnique.mockResolvedValue({ ...order, reprogramaciones: [] }); prisma.paradaRuta.findFirst.mockResolvedValue(null);
   prisma.$transaction.mockImplementation((operations: Promise<unknown>[]) => Promise.all(operations));
   service = new OrdersService(prisma as unknown as PrismaService, coverage);
 });
@@ -41,7 +41,8 @@ describe('US-005 consultas Prisma', () => {
     expect(prisma.pedido.findMany).toHaveBeenCalledWith(expect.objectContaining({ where: {}, orderBy: [{ creado_en: 'desc' }, { pedido_id: 'desc' }] }));
   });
   it('detalle con cliente y 404', async () => {
-    expect(await service.get(id)).toBe(order); expect(prisma.pedido.findUnique).toHaveBeenCalledWith({ where: { pedido_id: id }, include: { cliente: true } });
+    expect(await service.get(id)).toEqual({ ...order, reprogramaciones: [], ultimo_intento_fallido: null });
+    expect(prisma.pedido.findUnique).toHaveBeenCalledWith({ where: { pedido_id: id }, include: expect.objectContaining({ cliente: true, reprogramaciones: expect.objectContaining({ orderBy: { intento: 'asc' } }) }) });
     prisma.pedido.findUnique.mockResolvedValue(null); await expect(service.get(id)).rejects.toThrow('Pedido no encontrado');
   });
   it.each([{ page: 0 }, { page: -1 }, { page: 1.2 }, { page: 'abc' }, { page: 100001 }, { pageSize: -1 }, { pageSize: 0 }, { pageSize: 101 }, { pageSize: 1.2 }, { estado: 'INVENTADO' }, { prioridad: 'ALTA' }, { tipo_producto: 'OTRO' }, { search: 'a'.repeat(256) }, { search: ['a'] }])('rechaza query inválida %j', async query => {

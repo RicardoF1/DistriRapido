@@ -8,7 +8,8 @@ import { DAY_MS, limaDay, routesMatchingDeliveries } from './operations.service'
 // US-023 / RF-021: historial de operaciones terminadas (rutas COMPLETADA), de solo lectura.
 // El listado se ordena por fecha de finalización; el detalle reúne la trazabilidad completa:
 // planificación, confirmación (US-020), asignación, ejecución, entregas e incidencias (US-018)
-// y sostenibilidad (US-021). Se usa siempre la versión vigente, como en US-019.
+// y sostenibilidad (US-021), más la reprogramación de las entregas fallidas (US-024).
+// Se usa siempre la versión vigente, como en US-019.
 export const HISTORY_STATE = 'COMPLETADA';
 
 const deliveryCounts = (stops: { estado_entrega: string }[]) => ({
@@ -104,6 +105,7 @@ export class HistoryService {
               select: {
                 parada_id: true, pedido_id: true, secuencia: true, datos: true, estado_entrega: true, causa_no_entrega: true, atendido_en: true,
                 incidencias: { orderBy: [{ registrado_en: 'asc' }, { incidencia_id: 'asc' }], select: { incidencia_id: true, tipo: true, descripcion: true, detalle_complementario: true, registrado_en: true } },
+                reprogramacion: { select: { intento: true, ventana_nueva_inicio: true, ventana_nueva_fin: true, reprogramado_en: true, reprogramador: { select: { email: true } } } },
               },
             },
           },
@@ -113,7 +115,12 @@ export class HistoryService {
     if (!route || !route.versiones.length) throw new NotFoundException('La operación no existe o todavía no ha terminado.');
     const { versiones, alternativa, confirmador, ...rest } = route;
     const version = versiones[0];
-    const stops = version.paradas.map(({ datos, ...stop }) => ({ ...stop, direccion: direccion(datos) }));
+    const stops = version.paradas.map(({ datos, reprogramacion, ...stop }) => ({
+      ...stop,
+      direccion: direccion(datos),
+      // US-024: reprogramación hecha después de esta entrega fallida, o null.
+      reprogramacion: reprogramacion ? { intento: reprogramacion.intento, ventana_nueva_inicio: reprogramacion.ventana_nueva_inicio, ventana_nueva_fin: reprogramacion.ventana_nueva_fin, reprogramado_en: reprogramacion.reprogramado_en, reprogramado_por: reprogramacion.reprogramador?.email ?? null } : null,
+    }));
     return {
       ...rest,
       planificacion: { ...alternativa.ejecucion.version.planificacion, version: alternativa.ejecucion.version.numero },

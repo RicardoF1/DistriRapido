@@ -164,6 +164,13 @@ describe('US-023 / RF-021: historial de operaciones', () => {
     expect(button).toHaveAttribute('aria-expanded', 'false');
   });
 
+  it('US-024: indica cuándo se reprogramó una entrega fallida', async () => {
+    vi.mocked(historyApi.detail).mockResolvedValue({ ...detail, paradas: [detail.paradas[0], { ...detail.paradas[1], reprogramacion: { intento: 1, ventana_nueva_inicio: '2032-08-25T14:00:00Z', ventana_nueva_fin: '2032-08-25T16:00:00Z', reprogramado_en: '2032-08-22T14:00:00Z', reprogramado_por: 'operador@example.test' } }] });
+    renderPage();
+    await userEvent.click(await screen.findByRole('button', { name: /Ver detalle de la operación ABC-123/ }));
+    expect(await screen.findByText(/Reprogramada \(intento 1\) para el/)).toHaveTextContent(`Reprogramada (intento 1) para el ${formatDateTime('2032-08-25T14:00:00Z')} por operador@example.test`);
+  });
+
   it('muestra una ruta anterior a US-020 sin confirmación ni sostenibilidad', async () => {
     vi.mocked(historyApi.detail).mockResolvedValue({ ...detail, confirmado_en: null, confirmado_por: null, version_confirmada: null, conductor: null, sostenibilidad: null, paradas: [] });
     renderPage();

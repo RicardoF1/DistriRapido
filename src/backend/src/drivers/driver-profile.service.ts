@@ -5,6 +5,7 @@ import type { SessionIdentityDto } from '../auth/dto/auth-response.dto';
 import { Prisma } from '@prisma/client';
 import { UpdateDeliveryStatusDto } from './dto/update-delivery-status.dto';
 import { CreateDeliveryIncidentDto } from './dto/create-delivery-incident.dto';
+import { UNDELIVERABLE_FROM, UNDELIVERED_ORDER_STATE, type OrderState } from '../orders/order-status';
 
 const INCIDENT_SELECT = { incidencia_id: true, tipo: true, descripcion: true, detalle_complementario: true, registrado_en: true } as const;
 
@@ -179,6 +180,13 @@ export class DriverProfileService {
         await tx.pedido.update({
           where: { pedido_id: stop.pedido.pedido_id },
           data: { estado: 'ENTREGADO' },
+        });
+      }
+      // US-024: la entrega fallida deja el pedido NO_ENTREGADO, listo para reprogramarse.
+      if (dto.estado === 'NO_ENTREGADA' && UNDELIVERABLE_FROM.includes(stop.pedido.estado as OrderState)) {
+        await tx.pedido.update({
+          where: { pedido_id: stop.pedido.pedido_id },
+          data: { estado: UNDELIVERED_ORDER_STATE },
         });
       }
 

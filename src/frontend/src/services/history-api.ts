@@ -31,6 +31,8 @@ export interface HistoryStop {
   direccion: string | null;
   estado_entrega: DeliveryState;
   causa_no_entrega: string | null;
+  /** US-024: reprogramación hecha después de esta entrega fallida, o null. */
+  reprogramacion?: { intento: number; ventana_nueva_inicio: string; ventana_nueva_fin: string; reprogramado_en: string; reprogramado_por: string | null } | null;
   atendido_en: string | null;
   incidencias: DeliveryIncident[];
 }
