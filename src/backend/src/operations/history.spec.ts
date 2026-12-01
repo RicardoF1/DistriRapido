@@ -123,6 +123,18 @@ describe('US-023 historial: detalle', () => {
     expect(value.paradas[0]).not.toHaveProperty('datos');
   });
 
+  it('US-024: muestra la reprogramación de una entrega fallida y null en las demás', async () => {
+    const { prisma, service } = setup();
+    const nueva = { inicio: new Date('2030-03-04T15:00:00Z'), fin: new Date('2030-03-04T17:00:00Z'), en: new Date('2026-11-21T14:00:00Z') };
+    prisma.ruta.findFirst.mockResolvedValueOnce({ ...detailRow, versiones: [{ ...detailRow.versiones[0], paradas: [
+      { ...detailRow.versiones[0].paradas[0], reprogramacion: { intento: 1, ventana_nueva_inicio: nueva.inicio, ventana_nueva_fin: nueva.fin, reprogramado_en: nueva.en, reprogramador: { email: 'operador@example.test' } } },
+      { ...detailRow.versiones[0].paradas[1], reprogramacion: null },
+    ] }] });
+    const value = await service.detail('r1');
+    expect(value.paradas[0].reprogramacion).toEqual({ intento: 1, ventana_nueva_inicio: nueva.inicio, ventana_nueva_fin: nueva.fin, reprogramado_en: nueva.en, reprogramado_por: 'operador@example.test' });
+    expect(value.paradas[1].reprogramacion).toBeNull();
+  });
+
   it('responde confirmado_por null en rutas anteriores a US-020', async () => {
     const { prisma, service } = setup();
     prisma.ruta.findFirst.mockResolvedValueOnce({ ...detailRow, confirmador: null, confirmado_en: null, version_confirmada: null });

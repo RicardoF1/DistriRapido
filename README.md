@@ -52,11 +52,12 @@ Estado sobre `main` al cierre del Sprint 4 (2026-11-20). Repositorio público. L
 | Sprint 2: US-006 a US-009 | Estados de pedidos, vehículos, conductores y disponibilidad integrados en PR #5–#7. Gestión V_1_1_0 preparada a partir de evidencia técnica; no se declara cierre. |
 | Sprint 3: HGR-32 a HGR-36 | Consulta/comparación, asignación, panel del conductor y entregas. Los informes registran cierre administrativo en Jira y evidencia local de noviembre; esto no implica aceptación docente del producto completo. |
 | Sprint 04 — entregables | Informes técnicos de US-018 a US-023, Revisión y Retrospectiva del Sprint y Análisis Playwright (E2E en Chromium, Firefox y WebKit, rendimiento y resiliencia). Evaluación de usabilidad SUS (n = 10, promedio 72,0) y despliegue continuo a producción en Render. [Ver entregables](#sprint-04--entregables). |
+| Mantenimiento: US-024 (HGR-43) | Reprogramar pedidos no entregados: estado `NO_ENTREGADO`, reprogramación con ventana nueva y su reflejo en el historial. Implementada el 2026-12-01, después del cierre del Sprint 4. [Informe técnico](docs/otros/soporte-sprint-04/07%20US-024%20Reprogramar%20pedidos%20no%20entregados%20V_1_0_0.md). |
 | Inspección 04 — Green IT | Entrega independiente de reducción del impacto ambiental y estándares; conserva resultados históricos y limitaciones de evidencia. |
 
 La **interfaz sí permite asignar rutas**: [RouteAssignmentPanel](src/frontend/src/features/routes/RouteAssignmentPanel.tsx), integrado en [RouteDetailPage](src/frontend/src/pages/RouteDetailPage.tsx), con endpoint `PATCH /routes/:id/assignment`. Desde US-020 solo se asignan rutas confirmadas antes con `PATCH /routes/:id/confirmation`. La afirmación anterior de interfaz pendiente describía el estado previo al commit `7745ef3`.
 
-El cálculo documentado usa OSRM sobre un orden confirmado (`SECUENCIAL_OSRM`, `optimized=false`); no demuestra optimización genética global ni tráfico en tiempo real. La deuda de reprogramación de pedidos NO_ENTREGADA se registra como HGR-43. La PWA, la conformidad WCAG completa y la aceptación del PMV siguen pendientes. Los informes de cada fase conservan el alcance que tenían entonces.
+El cálculo documentado usa OSRM sobre un orden confirmado (`SECUENCIAL_OSRM`, `optimized=false`); no demuestra optimización genética global ni tráfico en tiempo real. La reprogramación de pedidos no entregados (HGR-43 / US-024), deuda del Sprint 3, se implementó el 2026-12-01 como mantenimiento posterior al Sprint 4 ([informe técnico](docs/otros/soporte-sprint-04/07%20US-024%20Reprogramar%20pedidos%20no%20entregados%20V_1_0_0.md)). La PWA, la conformidad WCAG completa y la aceptación del PMV siguen pendientes. Los informes de cada fase conservan el alcance que tenían entonces.
 
 ## Tecnologías y arquitectura
 
@@ -167,12 +168,12 @@ Se conservan los trece tipos de documento, sus nombres y sus versiones. Las fuen
 | 03. Declaración de la visión | [V_1_0_0](docs/01%20Inicio/03.%20Declaraci%C3%B3n%20de%20la%20visi%C3%B3n%20V_1_0_0.md) | Sin versión anterior adicional |
 | 04. Registro de supuestos y restricciones | [V_1_0_0](docs/01%20Inicio/04.%20Registro%20de%20supuestos%20y%20restricciones%20V_1_0_0.md) | Sin versión anterior adicional |
 | 05. Registro de interesados | [V_1_0_0](docs/01%20Inicio/05.%20Registro%20de%20interesados%20V_1_0_0.md) | Sin versión anterior adicional |
-| 06. Requisitos funcionales | [V_1_2_0](docs/01%20Inicio/06.%20Requisitos%20funcionales%20V_1_2_0.md) | [V_1_1_0](docs/01%20Inicio/06.%20Requisitos%20funcionales%20V_1_1_0.md) · [V_1_0_0](docs/01%20Inicio/06.%20Requisitos%20funcionales%20V_1_0_0.md) |
+| 06. Requisitos funcionales | [V_1_3_0](docs/01%20Inicio/06.%20Requisitos%20funcionales%20V_1_3_0.md) | [V_1_2_0](docs/01%20Inicio/06.%20Requisitos%20funcionales%20V_1_2_0.md) · [V_1_1_0](docs/01%20Inicio/06.%20Requisitos%20funcionales%20V_1_1_0.md) · [V_1_0_0](docs/01%20Inicio/06.%20Requisitos%20funcionales%20V_1_0_0.md) |
 | 07. Requisitos no funcionales | [V_1_0_0](docs/01%20Inicio/07.%20Requisitos%20no%20funcionales%20V_1_0_0.md) | Sin versión anterior adicional |
 | 08. Usuarios | [V_1_0_0](docs/01%20Inicio/08.%20Usuarios%20V_1_0_0.md) | Sin versión anterior adicional |
 | 09. Reglas de negocio | [V_1_2_0](docs/01%20Inicio/09.%20Reglas%20de%20negocio%20V_1_2_0.md) | [V_1_1_0](docs/01%20Inicio/09.%20Reglas%20de%20negocio%20V_1_1_0.md) · [V_1_0_0](docs/01%20Inicio/09.%20Reglas%20de%20negocio%20V_1_0_0.md) |
 | 10. Stack tecnológico | [V_1_2_0](docs/01%20Inicio/10.%20Stack%20tecnol%C3%B3gico%20V_1_2_0.md) | [V_1_1_0](docs/01%20Inicio/10.%20Stack%20tecnol%C3%B3gico%20V_1_1_0.md) · [V_1_0_0](docs/01%20Inicio/10.%20Stack%20tecnol%C3%B3gico%20V_1_0_0.md) |
-| 11. Base de datos | [V_1_2_0](docs/01%20Inicio/11.%20Base%20de%20datos%20V_1_2_0.md) | [V_1_1_0](docs/01%20Inicio/11.%20Base%20de%20datos%20V_1_1_0.md) · [V_1_0_0](docs/01%20Inicio/11.%20Base%20de%20datos%20V_1_0_0.md) |
+| 11. Base de datos | [V_1_3_0](docs/01%20Inicio/11.%20Base%20de%20datos%20V_1_3_0.md) | [V_1_2_0](docs/01%20Inicio/11.%20Base%20de%20datos%20V_1_2_0.md) · [V_1_1_0](docs/01%20Inicio/11.%20Base%20de%20datos%20V_1_1_0.md) · [V_1_0_0](docs/01%20Inicio/11.%20Base%20de%20datos%20V_1_0_0.md) |
 | 12. Modelo C4 | [V_1_2_0](docs/01%20Inicio/12.%20Modelo%20C4%20V_1_2_0.md) | [V_1_1_0](docs/01%20Inicio/12.%20Modelo%20C4%20V_1_1_0.md) · [V_1_0_0](docs/01%20Inicio/12.%20Modelo%20C4%20V_1_0_0.md) |
 | 13. Restricciones | [V_1_1_0](docs/01%20Inicio/13.%20Restricciones%20V_1_1_0.md) | [V_1_0_0](docs/01%20Inicio/13.%20Restricciones%20V_1_0_0.md) |
 
@@ -244,6 +245,7 @@ Informes técnicos de las historias del sprint (material de soporte, fuera de la
 - [04 US-021 Registrar sostenibilidad V_1_0_0](docs/otros/soporte-sprint-04/04%20US-021%20Registrar%20sostenibilidad%20V_1_0_0.md)
 - [05 US-022 Consultar indicadores V_1_0_0](docs/otros/soporte-sprint-04/05%20US-022%20Consultar%20indicadores%20V_1_0_0.md)
 - [06 US-023 Consultar historial V_1_0_0](docs/otros/soporte-sprint-04/06%20US-023%20Consultar%20historial%20V_1_0_0.md)
+- [07 US-024 Reprogramar pedidos no entregados V_1_0_0](docs/otros/soporte-sprint-04/07%20US-024%20Reprogramar%20pedidos%20no%20entregados%20V_1_0_0.md) — mantenimiento posterior al Sprint 4 (HGR-43)
 
 ### Inspección 04 — Green IT
 
@@ -307,6 +309,7 @@ Todos los documentos de `docs/otros/` (evidencia técnica, informes por historia
 - [US-021: Registrar información de sostenibilidad](docs/otros/soporte-sprint-04/04%20US-021%20Registrar%20sostenibilidad%20V_1_0_0.md)
 - [US-022: Consultar indicadores](docs/otros/soporte-sprint-04/05%20US-022%20Consultar%20indicadores%20V_1_0_0.md)
 - [US-023: Consultar historial](docs/otros/soporte-sprint-04/06%20US-023%20Consultar%20historial%20V_1_0_0.md)
+- [US-024: Reprogramar pedidos no entregados](docs/otros/soporte-sprint-04/07%20US-024%20Reprogramar%20pedidos%20no%20entregados%20V_1_0_0.md)
 - [Formulario SUS para Google Forms](docs/otros/soporte-sprint-04/usabilidad/Formulario%20SUS%20V_1_0_0.md)
 - [Guía de aplicación de la evaluación SUS](docs/otros/soporte-sprint-04/usabilidad/Gu%C3%ADa%20de%20aplicaci%C3%B3n%20SUS%20V_1_0_0.md)
 

@@ -86,6 +86,14 @@ export async function request<T>(path: string, options: RequestInit): Promise<T>
       throw new ApiError(typeof payload?.message === 'string' ? payload.message : messages?.length ? messages.join('\n') : fallback[response.status] ?? 'No se pudo consultar el seguimiento operativo.', response.status);
     }
 
+    // US-024: reprogramar un pedido; conserva el mensaje del backend (ventana, estado o concurrencia).
+    if (/^\/orders\/[^/]+\/reschedule$/.test(path) && response.status !== 401) {
+      const payload = await response.json().catch(() => null) as { message?: unknown } | null;
+      const fallback: Record<number, string> = { 400: 'Revisa la fecha, el horario de atención y las observaciones.', 403: 'No tienes permisos para reprogramar pedidos.', 404: 'Pedido no encontrado.', 409: 'El pedido ya no se puede reprogramar. Recarga el detalle.' };
+      const messages = Array.isArray(payload?.message) && payload.message.every(item => typeof item === 'string') ? payload.message as string[] : null;
+      throw new ApiError(typeof payload?.message === 'string' ? payload.message : messages?.length ? fallback[response.status] ?? messages.join(' ') : fallback[response.status] ?? 'No se pudo reprogramar el pedido.', response.status);
+    }
+
     const orderRead = /^\/orders(?:\?|\/)/.test(path);
     if (response.status === 401) throw new ApiError('Credenciales incorrectas o usuario no habilitado.', 401);
     if (response.status === 403) throw new ApiError(orderRead ? 'No tienes permisos para consultar pedidos.' : path === '/orders' ? 'No tienes permisos para registrar pedidos.' : 'No tienes permisos para administrar usuarios y roles.', 403);

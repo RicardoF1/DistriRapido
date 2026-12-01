@@ -107,6 +107,15 @@ th { background: var(--color-surface-low); white-space: nowrap; }
 .order-pagination .button { width: auto; }
 .order-detail-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
 .order-detail-section { padding: 1rem; border: 1px solid var(--color-border); border-radius: var(--radius-lg); }
+/* US-024: reprogramar entrega y su historial en el detalle del pedido. */
+.reschedule-panel, .order-detail-section[aria-labelledby='reschedules-title'] { grid-column: 1 / -1; }
+.reschedule-form fieldset { border: 0; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; min-width: 0; }
+.reschedule-form .form-field:last-child { grid-column: 1 / -1; }
+.reschedule-form textarea { width: 100%; min-width: 0; }
+.reschedule-form .button { width: auto; margin-top: 1rem; }
+.reschedule-history { margin: 0; padding-left: 1.25rem; display: grid; gap: .75rem; }
+.reschedule-history p { margin: 0; overflow-wrap: anywhere; }
+@media (max-width: 720px) { .reschedule-form fieldset { grid-template-columns: minmax(0, 1fr); } }
 .order-detail-section dl { margin: 0; }
 .order-detail-section dt { margin-top: .75rem; color: var(--color-text-muted); }
 .order-detail-section dd { margin: .25rem 0; overflow-wrap: anywhere; }
@@ -615,6 +624,7 @@ th, td { overflow-wrap: break-word; word-break: normal; }
 .order-en_ruta { background: var(--warning-50); border-color: var(--warning-100); color: var(--warning-800); }
 .order-entregado { background: var(--success-50); border-color: var(--success-100); color: var(--success-700); }
 .order-cancelado { background: var(--danger-50); border-color: var(--danger-100); color: var(--danger-700); }
+.order-no_entregado { background: var(--warning-50); border-color: var(--danger-100); color: var(--danger-700); }
 /* Acción de texto (como «Consultar · Editar» en las tablas), para acciones secundarias de una ficha. */
 .text-action { font-weight: var(--weight-semibold); font-size: var(--text-sm); }
 /* Acciones de tabla (enlaces o botones): siempre como enlace de texto, igual que «Consultar · Editar». */

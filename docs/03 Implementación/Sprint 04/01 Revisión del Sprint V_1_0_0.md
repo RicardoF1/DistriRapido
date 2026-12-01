@@ -76,7 +76,7 @@ Detalle por historia: [US-018](../../otros/soporte-sprint-04/01%20US-018%20Regis
 | Registro tardío en Jira | El «SCRUM Sprint 4» se creó y HGR-37 a HGR-40 se movieron a Finalizada el 2026-11-18, al cierre del periodo, y HGR-41 y HGR-42 el 2026-11-19, por lo que el burndown no refleja el avance diario | En el trabajo posterior, mover las historias en Jira a medida que avanzan |
 | Roles «Supervisor» y «Planificador» | No existen en el sistema; por decisión del equipo los ejercen Administrador y Operador / Técnico, también en US-022 y US-023 | Si se crean, basta con añadirlos a `OPERATIONS_ROLES` y a `PlanningGuard` |
 | Aviso de seguridad de `picomatch` (GHSA-fc5q-39xc-vjpf) | Detectado durante US-020. No hay versión corregida publicada, así que ninguna actualización lo resuelve todavía; es el único hallazgo que deja `npm audit` en rojo | Aplicar la versión corregida con `overrides` en cuanto se publique |
-| HGR-43 / US-024 (deuda del Sprint 3) | Sigue en el backlog | Reprogramar y replanificar pedidos no entregados |
+| HGR-43 / US-024 (deuda del Sprint 3) | **Resuelto el 2026-12-01**, después del cierre del sprint, como mantenimiento: estado de pedido «No entregado» y reprogramación con ventana nueva ([informe técnico](../../otros/soporte-sprint-04/07%20US-024%20Reprogramar%20pedidos%20no%20entregados%20V_1_0_0.md)) | Cerrar HGR-43 en Jira tras la revisión del equipo |
 | Corrección de registros de sostenibilidad | Fuera de alcance de US-021 (un solo registro por ruta) | Requiere una historia propia con trazabilidad del cambio |
 | Exportación del historial | Fuera de alcance de US-023 (la historia no la pide) | Requiere una historia propia |
 | Cobertura INEI en producción | Para la Inspección 5 se desplegó con la cobertura INEI v1.0.0, cuyo permiso de redistribución sigue sin confirmar; el frontend público sirve `coverage.geojson` | Reemplazarla por límites de OpenStreetMap o confirmar el permiso del INEI |
@@ -92,5 +92,6 @@ Detalle por historia: [US-018](../../otros/soporte-sprint-04/01%20US-018%20Regis
 | V_1_0_0 (actualización) | 2026-11-19 | Se incorporan US-022 y US-023, implementadas dentro del Sprint 4 por ser el último del proyecto (30 SP). Se retira la indicación de que pasaban al siguiente sprint, se actualizan la evidencia de calidad (incluida la ejecución E2E en tres navegadores), la demostración y los pendientes, y se registra que en Jira ambas historias se incorporaron al «SCRUM Sprint 4» como Finalizadas. |
 | V_1_0_0 (actualización) | 2026-11-19 | Se registran el entorno de producción en Render y la integración de `sprint-4` en `main` (PR #31), y se añaden como pendientes la cobertura INEI en producción, el plan gratuito de Render, `TRUST_PROXY` y las mejoras de usabilidad. |
 | V_1_0_0 (actualización) | 2026-11-20 | Se añaden las evidencias de la demostración y del entorno de producción, y el estado de las mejoras de usabilidad. |
+| V_1_0_0 (actualización) | 2026-12-01 | Se registra que la deuda HGR-43 / US-024 se implementó como mantenimiento posterior al Sprint 4. |
 
 [← Volver al README principal](../../../README.md)

@@ -13,12 +13,12 @@ Trece tipos documentales conservados, sin cambios académicos ni renombrados de 
 | 03. Declaración de la visión | [V_1_0_0](../docs/01%20Inicio/03.%20Declaraci%C3%B3n%20de%20la%20visi%C3%B3n%20V_1_0_0.md) | Sin versión anterior adicional |
 | 04. Registro de supuestos y restricciones | [V_1_0_0](../docs/01%20Inicio/04.%20Registro%20de%20supuestos%20y%20restricciones%20V_1_0_0.md) | Sin versión anterior adicional |
 | 05. Registro de interesados | [V_1_0_0](../docs/01%20Inicio/05.%20Registro%20de%20interesados%20V_1_0_0.md) | Sin versión anterior adicional |
-| 06. Requisitos funcionales | [V_1_1_0](../docs/01%20Inicio/06.%20Requisitos%20funcionales%20V_1_1_0.md) | [V_1_0_0](../docs/01%20Inicio/06.%20Requisitos%20funcionales%20V_1_0_0.md) |
+| 06. Requisitos funcionales | [V_1_3_0](../docs/01%20Inicio/06.%20Requisitos%20funcionales%20V_1_3_0.md) | [V_1_2_0](../docs/01%20Inicio/06.%20Requisitos%20funcionales%20V_1_2_0.md) · [V_1_1_0](../docs/01%20Inicio/06.%20Requisitos%20funcionales%20V_1_1_0.md) · [V_1_0_0](../docs/01%20Inicio/06.%20Requisitos%20funcionales%20V_1_0_0.md) |
 | 07. Requisitos no funcionales | [V_1_0_0](../docs/01%20Inicio/07.%20Requisitos%20no%20funcionales%20V_1_0_0.md) | Sin versión anterior adicional |
 | 08. Usuarios | [V_1_0_0](../docs/01%20Inicio/08.%20Usuarios%20V_1_0_0.md) | Sin versión anterior adicional |
 | 09. Reglas de negocio | [V_1_2_0](../docs/01%20Inicio/09.%20Reglas%20de%20negocio%20V_1_2_0.md) | [V_1_1_0](../docs/01%20Inicio/09.%20Reglas%20de%20negocio%20V_1_1_0.md) · [V_1_0_0](../docs/01%20Inicio/09.%20Reglas%20de%20negocio%20V_1_0_0.md) |
 | 10. Stack tecnológico | [V_1_1_0](../docs/01%20Inicio/10.%20Stack%20tecnol%C3%B3gico%20V_1_1_0.md) | [V_1_0_0](../docs/01%20Inicio/10.%20Stack%20tecnol%C3%B3gico%20V_1_0_0.md) |
-| 11. Base de datos | [V_1_2_0](../docs/01%20Inicio/11.%20Base%20de%20datos%20V_1_2_0.md) | [V_1_1_0](../docs/01%20Inicio/11.%20Base%20de%20datos%20V_1_1_0.md) · [V_1_0_0](../docs/01%20Inicio/11.%20Base%20de%20datos%20V_1_0_0.md) |
+| 11. Base de datos | [V_1_3_0](../docs/01%20Inicio/11.%20Base%20de%20datos%20V_1_3_0.md) | [V_1_2_0](../docs/01%20Inicio/11.%20Base%20de%20datos%20V_1_2_0.md) · [V_1_1_0](../docs/01%20Inicio/11.%20Base%20de%20datos%20V_1_1_0.md) · [V_1_0_0](../docs/01%20Inicio/11.%20Base%20de%20datos%20V_1_0_0.md) |
 | 12. Modelo C4 | [V_1_2_0](../docs/01%20Inicio/12.%20Modelo%20C4%20V_1_2_0.md) | [V_1_1_0](../docs/01%20Inicio/12.%20Modelo%20C4%20V_1_1_0.md) · [V_1_0_0](../docs/01%20Inicio/12.%20Modelo%20C4%20V_1_0_0.md) |
 | 13. Restricciones | [V_1_1_0](../docs/01%20Inicio/13.%20Restricciones%20V_1_1_0.md) | [V_1_0_0](../docs/01%20Inicio/13.%20Restricciones%20V_1_0_0.md) |
 
@@ -82,6 +82,7 @@ Informes técnicos de las historias (material de soporte):
 - [04 US-021 Registrar sostenibilidad V_1_0_0](otros/soporte-sprint-04/04%20US-021%20Registrar%20sostenibilidad%20V_1_0_0.md)
 - [05 US-022 Consultar indicadores V_1_0_0](otros/soporte-sprint-04/05%20US-022%20Consultar%20indicadores%20V_1_0_0.md)
 - [06 US-023 Consultar historial V_1_0_0](otros/soporte-sprint-04/06%20US-023%20Consultar%20historial%20V_1_0_0.md)
+- [07 US-024 Reprogramar pedidos no entregados V_1_0_0](otros/soporte-sprint-04/07%20US-024%20Reprogramar%20pedidos%20no%20entregados%20V_1_0_0.md)
 
 La Revisión del Sprint registra como pendientes la integración en `main` y la aceptación de las historias en Jira.
 

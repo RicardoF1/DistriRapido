@@ -15,6 +15,7 @@ export default defineConfig({
     '**/order-consultation.spec.ts', '**/order-navigation.spec.ts',
     '**/responsive.spec.ts', '**/admin-welcome.spec.ts', '**/admin-summary.spec.ts',
     '**/sprint4-operations.spec.ts',
+    '**/order-reschedule.spec.ts',
   ],
   workers: 1,
   fullyParallel: false,

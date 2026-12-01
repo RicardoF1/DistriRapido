@@ -43,7 +43,7 @@ export class RegisteredOrderDto {
   @ApiProperty({ format: 'date-time' }) ventana_fin!: Date;
   @ApiProperty({ enum: ORDER_PRIORITIES }) prioridad!: string;
   @ApiProperty({ enum: PRODUCT_TYPES }) tipo_producto!: string;
-  @ApiProperty({ enum: ['PENDIENTE'], readOnly: true }) estado!: string;
+  @ApiProperty({ enum: ORDER_STATES, readOnly: true }) estado!: string;
   @ApiProperty({ format: 'date-time', readOnly: true }) creado_en!: Date;
 }
 
@@ -52,4 +52,11 @@ export class UpdateOrderStatusDto {
   @IsDefined()
   @IsIn(ORDER_STATES)
   estado!: string;
+}
+
+/** US-024: nueva ventana de entrega para un pedido NO_ENTREGADO. */
+export class RescheduleOrderDto {
+  @ApiProperty({ format: 'date-time', description: 'Inicio de la nueva ventana, futuro, ISO 8601 con zona horaria.' }) @IsISO8601({ strict: true }) @Matches(/T[^T]*(?:Z|[+-]\d{2}:\d{2})$/) ventana_inicio!: string;
+  @ApiProperty({ format: 'date-time', description: 'Fin de la nueva ventana, posterior al inicio.' }) @IsISO8601({ strict: true }) @Matches(/T[^T]*(?:Z|[+-]\d{2}:\d{2})$/) ventana_fin!: string;
+  @ApiPropertyOptional({ maxLength: 500, description: 'Acuerdo con el cliente u otra nota de la reprogramación.' }) @IsOptional() @Transform(trim) @IsString() @MinLength(1) @MaxLength(500) observaciones?: string;
 }

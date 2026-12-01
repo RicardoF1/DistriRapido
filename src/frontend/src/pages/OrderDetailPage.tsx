@@ -6,7 +6,8 @@ import { useAuth } from '../hooks/useAuth';
 import { ErrorMessage } from '../components/ui/ErrorMessage';
 import { ORDER_STATES, type OrderRead } from '../types/orders';
 import { formatOrderDate, orderLabel } from '../features/orders/order-display';
-const ORDER_TRANSITIONS: Record<string, string[]> = { PENDIENTE: ['EN_PREPARACION', 'CANCELADO'], EN_PREPARACION: ['EN_RUTA', 'CANCELADO'], EN_RUTA: ['ENTREGADO', 'CANCELADO'], ENTREGADO: [], CANCELADO: [] };
+import { RescheduleOrderPanel } from '../features/orders/RescheduleOrderPanel';
+const ORDER_TRANSITIONS: Record<string, string[]> = { PENDIENTE: ['EN_PREPARACION', 'CANCELADO'], EN_PREPARACION: ['EN_RUTA', 'CANCELADO'], EN_RUTA: ['ENTREGADO', 'CANCELADO'], ENTREGADO: [], NO_ENTREGADO: ['CANCELADO'], CANCELADO: [] };
 export function OrderDetailPage() {
   const { id = '' } = useParams(); const { acceptSession } = useAuth();
   const [order, setOrder] = useState<OrderRead | null>(null); const [loading, setLoading] = useState(true); const [error, setError] = useState(''); const [attempt, setAttempt] = useState(0); const [nextState, setNextState] = useState(''); const [saving, setSaving] = useState(false); const [message, setMessage] = useState('');
@@ -35,6 +36,14 @@ export function OrderDetailPage() {
       {section('Ubicación de entrega', [['Dirección', order.cliente.direccion], ['Referencia', order.cliente.referencia || 'No informada']])}
       {section('Carga', [['Descripción', order.descripcion_carga || 'No informada'], ['Peso', `${order.peso_kg} kg`], ['Volumen', order.volumen_m3 === null ? 'No informado' : `${order.volumen_m3} m³`], ['Tipo de producto', orderLabel(order.tipo_producto)]])}
       {section('Entrega', [['Inicio de ventana', formatOrderDate(order.ventana_inicio)], ['Fin de ventana', formatOrderDate(order.ventana_fin)], ['Prioridad', orderLabel(order.prioridad)], ['Zona horaria', 'America/Lima (UTC−05:00)']])}
+      {order.estado === 'NO_ENTREGADO' && <RescheduleOrderPanel order={order} onUnauthorized={() => acceptSession(null)} onRescheduled={(updated, text) => { setOrder(updated); setNextState(''); setError(''); setMessage(text); }} />}
+      {(order.reprogramaciones?.length ?? 0) > 0 && <section className="order-detail-section" aria-labelledby="reschedules-title"><h2 id="reschedules-title">Reprogramaciones</h2><ol className="reschedule-history">{order.reprogramaciones!.map(item => <li key={item.reprogramacion_id}>
+        <p><strong>Intento {item.intento}</strong> · reprogramado el {formatOrderDate(item.reprogramado_en)}{item.reprogramado_por ? ` por ${item.reprogramado_por}` : ''}</p>
+        <p>Causa de no entrega: {item.causa_no_entrega}</p>
+        <p>Ventana anterior: {formatOrderDate(item.ventana_anterior_inicio)} → {formatOrderDate(item.ventana_anterior_fin)}</p>
+        <p>Nueva ventana: {formatOrderDate(item.ventana_nueva_inicio)} → {formatOrderDate(item.ventana_nueva_fin)}</p>
+        {item.observaciones && <p>Observaciones: {item.observaciones}</p>}
+      </li>)}</ol></section>}
     </div>}
   </section>;
 }
