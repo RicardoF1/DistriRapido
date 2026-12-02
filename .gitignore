@@ -35,3 +35,21 @@ desktop.ini
 
 # Informes locales de Lighthouse CI (Green IT); en CI se guardan como artefacto.
 .lighthouseci/
+
+# Dependencias y entornos virtuales de Python, por si se usan scripts auxiliares
+venv/
+.venv/
+__pycache__/
+
+# Claves, certificados y copias locales de la base de datos
+*.pem
+*.key
+*.p12
+*.pfx
+*.dump
+
+# Restos de parches y copias de seguridad
+*.patch
+*.orig
+*.rej
+*.bak

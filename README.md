@@ -21,6 +21,8 @@ Nombre académico: **Plataforma web con Algoritmo Genético para optimizar rutas
 - [Fase 01: Inicio del Proyecto](#fase-01-inicio-del-proyecto)
 - [Fase 02: Planificación del Proyecto](#fase-02-planificación-del-proyecto)
 - [Fase 03: Implementación del Proyecto](#fase-03-implementación-del-proyecto)
+- [Fase 04: Cierre del Proyecto](#fase-04-cierre-del-proyecto)
+- [Fase 05: Video del Proyecto](#fase-05-video-del-proyecto)
 - [Índice completo del material de soporte](#índice-completo-del-material-de-soporte)
 - [Versionamiento y evidencias](#versionamiento-y-evidencias)
 
@@ -44,7 +46,7 @@ El PMV prioriza centralizar usuarios, pedidos, vehículos y conductores y permit
 
 ## Estado vigente e historia
 
-Estado sobre `main` al cierre del Sprint 4 (2026-11-20). Repositorio público. Los tres workflows obligatorios (`ci.yml`, `tests.yml` y `deploy-production.yml`) están en verde y el sistema está desplegado en **https://distrirapido.onrender.com**. Los resultados de sprints anteriores enlazados son históricos.
+Estado sobre `main` al 2026-12-02 (`fa9680b`). Repositorio público. Los tres workflows obligatorios (`ci.yml`, `tests.yml` y `deploy-production.yml`) están en verde y el sistema está desplegado en **https://distrirapido.onrender.com**. Los resultados de sprints anteriores enlazados son históricos.
 
 | Incremento | Evidencia y límite |
 |---|---|
@@ -53,6 +55,7 @@ Estado sobre `main` al cierre del Sprint 4 (2026-11-20). Repositorio público. L
 | Sprint 3: HGR-32 a HGR-36 | Consulta/comparación, asignación, panel del conductor y entregas. Los informes registran cierre administrativo en Jira y evidencia local de noviembre; esto no implica aceptación docente del producto completo. |
 | Sprint 04 — entregables | Informes técnicos de US-018 a US-023, Revisión y Retrospectiva del Sprint y Análisis Playwright (E2E en Chromium, Firefox y WebKit, rendimiento y resiliencia). Evaluación de usabilidad SUS (n = 10, promedio 72,0) y despliegue continuo a producción en Render. [Ver entregables](#sprint-04--entregables). |
 | Mantenimiento: US-024 (HGR-43) | Reprogramar pedidos no entregados: estado `NO_ENTREGADO`, reprogramación con ventana nueva y su reflejo en el historial. Implementada el 2026-12-01, después del cierre del Sprint 4. [Informe técnico](docs/otros/soporte-sprint-04/07%20US-024%20Reprogramar%20pedidos%20no%20entregados%20V_1_0_0.md). |
+| Cierre del proyecto | 105 de los 118 SP de la línea base están en `main`. US-012 (optimizar rutas) no se entregó. [Reportes de cierre](#fase-04-cierre-del-proyecto). |
 | Inspección 04 — Green IT | Entrega independiente de reducción del impacto ambiental y estándares; conserva resultados históricos y limitaciones de evidencia. |
 
 La **interfaz sí permite asignar rutas**: [RouteAssignmentPanel](src/frontend/src/features/routes/RouteAssignmentPanel.tsx), integrado en [RouteDetailPage](src/frontend/src/pages/RouteDetailPage.tsx), con endpoint `PATCH /routes/:id/assignment`. Desde US-020 solo se asignan rutas confirmadas antes con `PATCH /routes/:id/confirmation`. La afirmación anterior de interfaz pendiente describía el estado previo al commit `7745ef3`.
@@ -84,7 +87,7 @@ flowchart LR
     Cobertura --> API
 ```
 
-La autorización y la cobertura se validan también en servidor. Consulta el [C4 histórico V_1_1_0](docs/01%20Inicio/12.%20Modelo%20C4%20V_1_1_0.md), el [diseño de rutas](docs/otros/superpowers/specs/2026-10-29-routing-osrm-design.md) y los README de [backend](src/backend/README.md), [frontend](src/frontend/README.md) y [geodata](geodata/README.md).
+La autorización y la cobertura se validan también en servidor. Consulta el [Modelo C4 V_1_3_0](docs/01%20Inicio/12.%20Modelo%20C4%20V_1_3_0.md), el [diseño de rutas](docs/otros/superpowers/specs/2026-10-29-routing-osrm-design.md) y los README de [backend](src/backend/README.md), [frontend](src/frontend/README.md) y [geodata](geodata/README.md).
 
 ## Instalación
 
@@ -142,20 +145,22 @@ Salidas: `src/backend/dist` y `src/frontend/dist`. Estos comandos no sustituyen 
 
 ## Despliegue
 
-El procedimiento disponible es **local con Docker Compose**, no una publicación productiva acreditada. Con secretos configurados, cobertura autorizada y esquema previamente preparado:
+**Producción:** https://distrirapido.onrender.com, desplegada desde `main` por [deploy-production.yml](.github/workflows/deploy-production.yml) cuando `tests.yml` termina en verde. Configuración, operación y arranque en frío: [Despliegue en Render V_1_1_0](docs/otros/despliegue/Despliegue%20en%20Render%20V_1_1_0.md).
+
+**Local con Docker Compose**, con secretos configurados, cobertura autorizada y esquema previamente preparado:
 
 ```sh
 docker compose build backend frontend
 docker compose up -d postgres backend frontend
 ```
 
-El arranque de API usa `node dist/main.js` y no aplica migraciones automáticamente. OSRM requiere el [overlay y recursos descritos en su guía](infra/osrm/README.md); no se aprovisiona automáticamente con esos comandos. En producción se deben configurar HTTPS, orígenes reales, política de seguridad y operación de datos; la aprobación de ese despliegue está pendiente.
+El arranque de API usa `node dist/main.js` y no aplica migraciones automáticamente. OSRM requiere el [overlay y recursos descritos en su guía](infra/osrm/README.md); no se aprovisiona automáticamente con esos comandos. En producción, HTTPS lo aporta Render y las variables están en la guía de despliegue.
 
 INEI se ofrece con referencia provisional a límites 2023; los metadatos internos de 2026 no prueban vigencia administrativa. La licencia de redistribución sigue pendiente: no publicar el paquete geográfico ni imágenes Docker que lo contengan. [Política y comprobaciones](geodata/README.md).
 
 ## Video explicativo
 
-El video del proyecto (≈ 5 minutos: elevator pitch de 1 minuto y demostración técnica de 4 minutos, en `.mp4`) es un entregable de la evaluación final de la Semana 16 y se alojará en `docs/05 Video proyecto/`, según la consigna de cierre del proyecto. Para la Inspección 5, la demostración se realiza en vivo sobre el entorno de producción.
+El video del proyecto (≈ 5 minutos: elevator pitch de 1 minuto y demostración técnica de 4 minutos, en `.mp4`) es un entregable de la evaluación final de la Semana 16 y se aloja en `docs/05 Video proyecto/`. Está pendiente de grabación: [Fase 05](#fase-05-video-del-proyecto).
 
 ## Fase 01: Inicio del Proyecto
 
@@ -171,21 +176,21 @@ Se conservan los trece tipos de documento, sus nombres y sus versiones. Las fuen
 | 06. Requisitos funcionales | [V_1_3_0](docs/01%20Inicio/06.%20Requisitos%20funcionales%20V_1_3_0.md) | [V_1_2_0](docs/01%20Inicio/06.%20Requisitos%20funcionales%20V_1_2_0.md) · [V_1_1_0](docs/01%20Inicio/06.%20Requisitos%20funcionales%20V_1_1_0.md) · [V_1_0_0](docs/01%20Inicio/06.%20Requisitos%20funcionales%20V_1_0_0.md) |
 | 07. Requisitos no funcionales | [V_1_0_0](docs/01%20Inicio/07.%20Requisitos%20no%20funcionales%20V_1_0_0.md) | Sin versión anterior adicional |
 | 08. Usuarios | [V_1_0_0](docs/01%20Inicio/08.%20Usuarios%20V_1_0_0.md) | Sin versión anterior adicional |
-| 09. Reglas de negocio | [V_1_2_0](docs/01%20Inicio/09.%20Reglas%20de%20negocio%20V_1_2_0.md) | [V_1_1_0](docs/01%20Inicio/09.%20Reglas%20de%20negocio%20V_1_1_0.md) · [V_1_0_0](docs/01%20Inicio/09.%20Reglas%20de%20negocio%20V_1_0_0.md) |
+| 09. Reglas de negocio | [V_1_3_0](docs/01%20Inicio/09.%20Reglas%20de%20negocio%20V_1_3_0.md) | [V_1_2_0](docs/01%20Inicio/09.%20Reglas%20de%20negocio%20V_1_2_0.md) · [V_1_1_0](docs/01%20Inicio/09.%20Reglas%20de%20negocio%20V_1_1_0.md) · [V_1_0_0](docs/01%20Inicio/09.%20Reglas%20de%20negocio%20V_1_0_0.md) |
 | 10. Stack tecnológico | [V_1_2_0](docs/01%20Inicio/10.%20Stack%20tecnol%C3%B3gico%20V_1_2_0.md) | [V_1_1_0](docs/01%20Inicio/10.%20Stack%20tecnol%C3%B3gico%20V_1_1_0.md) · [V_1_0_0](docs/01%20Inicio/10.%20Stack%20tecnol%C3%B3gico%20V_1_0_0.md) |
 | 11. Base de datos | [V_1_3_0](docs/01%20Inicio/11.%20Base%20de%20datos%20V_1_3_0.md) | [V_1_2_0](docs/01%20Inicio/11.%20Base%20de%20datos%20V_1_2_0.md) · [V_1_1_0](docs/01%20Inicio/11.%20Base%20de%20datos%20V_1_1_0.md) · [V_1_0_0](docs/01%20Inicio/11.%20Base%20de%20datos%20V_1_0_0.md) |
-| 12. Modelo C4 | [V_1_2_0](docs/01%20Inicio/12.%20Modelo%20C4%20V_1_2_0.md) | [V_1_1_0](docs/01%20Inicio/12.%20Modelo%20C4%20V_1_1_0.md) · [V_1_0_0](docs/01%20Inicio/12.%20Modelo%20C4%20V_1_0_0.md) |
-| 13. Restricciones | [V_1_1_0](docs/01%20Inicio/13.%20Restricciones%20V_1_1_0.md) | [V_1_0_0](docs/01%20Inicio/13.%20Restricciones%20V_1_0_0.md) |
+| 12. Modelo C4 | [V_1_3_0](docs/01%20Inicio/12.%20Modelo%20C4%20V_1_3_0.md) | [V_1_2_0](docs/01%20Inicio/12.%20Modelo%20C4%20V_1_2_0.md) · [V_1_1_0](docs/01%20Inicio/12.%20Modelo%20C4%20V_1_1_0.md) · [V_1_0_0](docs/01%20Inicio/12.%20Modelo%20C4%20V_1_0_0.md) |
+| 13. Restricciones | [V_1_2_0](docs/01%20Inicio/13.%20Restricciones%20V_1_2_0.md) | [V_1_1_0](docs/01%20Inicio/13.%20Restricciones%20V_1_1_0.md) · [V_1_0_0](docs/01%20Inicio/13.%20Restricciones%20V_1_0_0.md) |
 
 *Referencia vigente dentro de la serie documental disponible; no implica aceptación humana ni vigencia de todas sus afirmaciones sobre el software actual. Se conserva cada versión anterior.
 
 ## Fase 02: Planificación del Proyecto
 
-Los cuatro informes permanecen directamente en `docs/02 Planificación/`, con sus versiones y las cinco capturas originales de Jira:
+Los cuatro informes están en `docs/02 Planificación/`, con las cinco capturas originales de Jira. Tres se actualizaron al cierre y conservan su versión anterior:
 
-- [01 Transformando a ágil V_1_0_0](docs/02%20Planificaci%C3%B3n/01%20Transformando%20a%20%C3%A1gil%20V_1_0_0.md)
-- [02 Artefactos Jira V_1_0_0](docs/02%20Planificaci%C3%B3n/02%20Artefactos%20Jira%20V_1_0_0.md)
-- [03 Registro de riesgos V_1_0_0](docs/02%20Planificaci%C3%B3n/03%20Registro%20de%20riesgos%20V_1_0_0.md)
+- [01 Transformando a ágil V_1_1_0](docs/02%20Planificaci%C3%B3n/01%20Transformando%20a%20%C3%A1gil%20V_1_1_0.md) · antecedente: [V_1_0_0](docs/02%20Planificaci%C3%B3n/01%20Transformando%20a%20%C3%A1gil%20V_1_0_0.md)
+- [02 Artefactos Jira V_1_1_0](docs/02%20Planificaci%C3%B3n/02%20Artefactos%20Jira%20V_1_1_0.md) · antecedente: [V_1_0_0](docs/02%20Planificaci%C3%B3n/02%20Artefactos%20Jira%20V_1_0_0.md)
+- [03 Registro de riesgos V_1_1_0](docs/02%20Planificaci%C3%B3n/03%20Registro%20de%20riesgos%20V_1_1_0.md) · antecedente: [V_1_0_0](docs/02%20Planificaci%C3%B3n/03%20Registro%20de%20riesgos%20V_1_0_0.md)
 - [04 Presupuesto del proyecto V_1_0_0](docs/02%20Planificaci%C3%B3n/04%20Presupuesto%20del%20proyecto%20V_1_0_0.md)
 
 ## Fase 03: Implementación del Proyecto
@@ -235,7 +240,7 @@ Entregables de cierre para la Inspección 5 (2026-11-20). Cada documento enlaza 
 - [03 Analisis PlayWrigth V_1_0_0](docs/03%20Implementaci%C3%B3n/Sprint%2004/03%20Analisis%20PlayWrigth%20V_1_0_0.md)
 - [04 Usabilidad V_1_0_0](docs/03%20Implementaci%C3%B3n/Sprint%2004/04%20Usabilidad%20V_1_0_0.md) — SUS con n = 10: promedio 72,0, nota C+, «Bueno», cumple el umbral de 68. Material de aplicación: [Guía de aplicación SUS V_1_0_0](docs/otros/soporte-sprint-04/usabilidad/Gu%C3%ADa%20de%20aplicaci%C3%B3n%20SUS%20V_1_0_0.md).
 
-Workflows de GitHub Actions: [ci.yml](.github/workflows/ci.yml) (typecheck, lint, pruebas, build, auditoría y CodeQL) · [tests.yml](.github/workflows/tests.yml) (backend, Vitest y E2E en Chromium, Firefox y WebKit, con el reporte HTML como artifact). [deploy-production.yml](.github/workflows/deploy-production.yml) (tras `tests.yml` en verde sobre `main`: imágenes en GHCR, migraciones, despliegue en Render y verificación de la URL pública). Configuración y operación: [Despliegue en Render V_1_0_0](docs/otros/despliegue/Despliegue%20en%20Render%20V_1_0_0.md).
+Workflows de GitHub Actions: [ci.yml](.github/workflows/ci.yml) (typecheck, lint, pruebas, build, auditoría y CodeQL) · [tests.yml](.github/workflows/tests.yml) (backend, Vitest y E2E en Chromium, Firefox y WebKit, con el reporte HTML como artifact). [deploy-production.yml](.github/workflows/deploy-production.yml) (tras `tests.yml` en verde sobre `main`: imágenes en GHCR, migraciones, despliegue en Render y verificación de la URL pública). Configuración y operación: [Despliegue en Render V_1_1_0](docs/otros/despliegue/Despliegue%20en%20Render%20V_1_1_0.md).
 
 Informes técnicos de las historias del sprint (material de soporte, fuera de la carpeta de entregables):
 
@@ -258,7 +263,25 @@ Ocho optimizaciones documentadas con antes/después y estimación SWDM v4. Los r
 
 [Índice documental y procedencia del material auxiliar](docs/README.md) · [Informe histórico de adecuación y pendientes](docs/otros/INFORME-EVALUACION-TP2.md).
 
-Seguimiento y Control cuenta con evidencia parcial en informes de estado, impedimentos, Jira y calidad; su informe consolidado sigue pendiente. El video, la aceptación del PMV y el cierre global son requisitos generales del proyecto, no obligaciones atribuidas específicamente a Semana 13. Su validación continúa pendiente.
+El seguimiento y control consolidado está en los reportes de cierre (Fase 04). La aceptación formal del PMV sigue pendiente.
+
+## Fase 04: Cierre del Proyecto
+
+Siete reportes de la evaluación final, con datos de Git, GitHub Actions y Jira al 2026-12-02. Cada uno enlaza de vuelta a este README. Los datos que dependen del equipo figuran como `⏳ PENDIENTE`.
+
+- [01 Reporte de Estado V_1_0_0](docs/04%20Cierre/01%20Reporte%20de%20Estado%20V_1_0_0.md) — estado al 2026-12-02 frente al periodo anterior
+- [02 Reporte de Variación V_1_0_0](docs/04%20Cierre/02%20Reporte%20de%20Variaci%C3%B3n%20V_1_0_0.md) — cronograma, costo, calidad y diferencias entre Jira y Git
+- [03 Reporte de Análisis de Valor Ganado - EVM V_1_0_0](docs/04%20Cierre/03%20Reporte%20de%20An%C3%A1lisis%20de%20Valor%20Ganado%20-%20EVM%20V_1_0_0.md) — PV, EV, SV y SPI; el costo real está pendiente
+- [04 Tableros de Control - Híbridos V_1_0_0](docs/04%20Cierre/04%20Tableros%20de%20Control%20-%20H%C3%ADbridos%20V_1_0_0.md) — semáforo RAG y gráficos de desempeño
+- [05 Radiadores de Información V_1_0_0](docs/04%20Cierre/05%20Radiadores%20de%20Informaci%C3%B3n%20V_1_0_0.md) — burndown, burnup, tablero, mood chart y retrospectivas
+- [06 Reporte Final del Proyecto V_1_0_0](docs/04%20Cierre/06%20Reporte%20Final%20del%20Proyecto%20V_1_0_0.md) — cumplimiento del Acta, cronograma y cierre
+- [07 Reporte Final de Lecciones Aprendidas V_1_0_0](docs/04%20Cierre/07%20Reporte%20Final%20de%20Lecciones%20Aprendidas%20V_1_0_0.md) — matriz por categorías y conclusiones
+
+Documentos previos actualizados al cierre: [Reglas de negocio V_1_3_0](docs/01%20Inicio/09.%20Reglas%20de%20negocio%20V_1_3_0.md) · [Modelo C4 V_1_3_0](docs/01%20Inicio/12.%20Modelo%20C4%20V_1_3_0.md) · [Restricciones V_1_2_0](docs/01%20Inicio/13.%20Restricciones%20V_1_2_0.md) · [Transformando a ágil V_1_1_0](docs/02%20Planificaci%C3%B3n/01%20Transformando%20a%20%C3%A1gil%20V_1_1_0.md) · [Artefactos Jira V_1_1_0](docs/02%20Planificaci%C3%B3n/02%20Artefactos%20Jira%20V_1_1_0.md) · [Registro de riesgos V_1_1_0](docs/02%20Planificaci%C3%B3n/03%20Registro%20de%20riesgos%20V_1_1_0.md) · [Despliegue en Render V_1_1_0](docs/otros/despliegue/Despliegue%20en%20Render%20V_1_1_0.md). US-024 ya había actualizado Requisitos funcionales y Base de datos a V_1_3_0.
+
+## Fase 05: Video del Proyecto
+
+- [Carpeta y requisitos del video](docs/05%20Video%20proyecto/README.md) — pendiente de grabación
 
 ## Índice completo del material de soporte
 
@@ -315,7 +338,7 @@ Todos los documentos de `docs/otros/` (evidencia técnica, informes por historia
 
 **Despliegue**
 
-- [Despliegue en producción (Render)](docs/otros/despliegue/Despliegue%20en%20Render%20V_1_0_0.md)
+- [Despliegue en producción (Render) V_1_1_0](docs/otros/despliegue/Despliegue%20en%20Render%20V_1_1_0.md) · antecedente: [V_1_0_0](docs/otros/despliegue/Despliegue%20en%20Render%20V_1_0_0.md)
 
 **Planes y especificaciones técnicas**
 
