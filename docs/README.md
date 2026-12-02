@@ -16,21 +16,21 @@ Trece tipos documentales conservados, sin cambios académicos ni renombrados de 
 | 06. Requisitos funcionales | [V_1_3_0](../docs/01%20Inicio/06.%20Requisitos%20funcionales%20V_1_3_0.md) | [V_1_2_0](../docs/01%20Inicio/06.%20Requisitos%20funcionales%20V_1_2_0.md) · [V_1_1_0](../docs/01%20Inicio/06.%20Requisitos%20funcionales%20V_1_1_0.md) · [V_1_0_0](../docs/01%20Inicio/06.%20Requisitos%20funcionales%20V_1_0_0.md) |
 | 07. Requisitos no funcionales | [V_1_0_0](../docs/01%20Inicio/07.%20Requisitos%20no%20funcionales%20V_1_0_0.md) | Sin versión anterior adicional |
 | 08. Usuarios | [V_1_0_0](../docs/01%20Inicio/08.%20Usuarios%20V_1_0_0.md) | Sin versión anterior adicional |
-| 09. Reglas de negocio | [V_1_2_0](../docs/01%20Inicio/09.%20Reglas%20de%20negocio%20V_1_2_0.md) | [V_1_1_0](../docs/01%20Inicio/09.%20Reglas%20de%20negocio%20V_1_1_0.md) · [V_1_0_0](../docs/01%20Inicio/09.%20Reglas%20de%20negocio%20V_1_0_0.md) |
-| 10. Stack tecnológico | [V_1_1_0](../docs/01%20Inicio/10.%20Stack%20tecnol%C3%B3gico%20V_1_1_0.md) | [V_1_0_0](../docs/01%20Inicio/10.%20Stack%20tecnol%C3%B3gico%20V_1_0_0.md) |
+| 09. Reglas de negocio | [V_1_3_0](../docs/01%20Inicio/09.%20Reglas%20de%20negocio%20V_1_3_0.md) | [V_1_2_0](../docs/01%20Inicio/09.%20Reglas%20de%20negocio%20V_1_2_0.md) · [V_1_1_0](../docs/01%20Inicio/09.%20Reglas%20de%20negocio%20V_1_1_0.md) · [V_1_0_0](../docs/01%20Inicio/09.%20Reglas%20de%20negocio%20V_1_0_0.md) |
+| 10. Stack tecnológico | [V_1_2_0](../docs/01%20Inicio/10.%20Stack%20tecnol%C3%B3gico%20V_1_2_0.md) | [V_1_1_0](../docs/01%20Inicio/10.%20Stack%20tecnol%C3%B3gico%20V_1_1_0.md) · [V_1_0_0](../docs/01%20Inicio/10.%20Stack%20tecnol%C3%B3gico%20V_1_0_0.md) |
 | 11. Base de datos | [V_1_3_0](../docs/01%20Inicio/11.%20Base%20de%20datos%20V_1_3_0.md) | [V_1_2_0](../docs/01%20Inicio/11.%20Base%20de%20datos%20V_1_2_0.md) · [V_1_1_0](../docs/01%20Inicio/11.%20Base%20de%20datos%20V_1_1_0.md) · [V_1_0_0](../docs/01%20Inicio/11.%20Base%20de%20datos%20V_1_0_0.md) |
-| 12. Modelo C4 | [V_1_2_0](../docs/01%20Inicio/12.%20Modelo%20C4%20V_1_2_0.md) | [V_1_1_0](../docs/01%20Inicio/12.%20Modelo%20C4%20V_1_1_0.md) · [V_1_0_0](../docs/01%20Inicio/12.%20Modelo%20C4%20V_1_0_0.md) |
-| 13. Restricciones | [V_1_1_0](../docs/01%20Inicio/13.%20Restricciones%20V_1_1_0.md) | [V_1_0_0](../docs/01%20Inicio/13.%20Restricciones%20V_1_0_0.md) |
+| 12. Modelo C4 | [V_1_3_0](../docs/01%20Inicio/12.%20Modelo%20C4%20V_1_3_0.md) | [V_1_2_0](../docs/01%20Inicio/12.%20Modelo%20C4%20V_1_2_0.md) · [V_1_1_0](../docs/01%20Inicio/12.%20Modelo%20C4%20V_1_1_0.md) · [V_1_0_0](../docs/01%20Inicio/12.%20Modelo%20C4%20V_1_0_0.md) |
+| 13. Restricciones | [V_1_2_0](../docs/01%20Inicio/13.%20Restricciones%20V_1_2_0.md) | [V_1_1_0](../docs/01%20Inicio/13.%20Restricciones%20V_1_1_0.md) · [V_1_0_0](../docs/01%20Inicio/13.%20Restricciones%20V_1_0_0.md) |
 
 *Referencia vigente dentro de la serie documental disponible; no implica aceptación humana ni vigencia de todas sus afirmaciones sobre el software actual. Se conserva cada versión anterior.
 
 ## Planificación
 
-Los cuatro informes siguen directamente en `02 Planificación/`. Las cinco capturas Jira originales permanecen allí y documentan la planificación histórica del Sprint 1.
+Los cuatro informes siguen directamente en `02 Planificación/`; tres se actualizaron a V_1_1_0 al cierre. Las cinco capturas Jira originales permanecen allí y documentan la planificación histórica del Sprint 1.
 
-- [01 Transformando a ágil V_1_0_0](../docs/02%20Planificaci%C3%B3n/01%20Transformando%20a%20%C3%A1gil%20V_1_0_0.md)
-- [02 Artefactos Jira V_1_0_0](../docs/02%20Planificaci%C3%B3n/02%20Artefactos%20Jira%20V_1_0_0.md)
-- [03 Registro de riesgos V_1_0_0](../docs/02%20Planificaci%C3%B3n/03%20Registro%20de%20riesgos%20V_1_0_0.md)
+- [01 Transformando a ágil V_1_1_0](../docs/02%20Planificaci%C3%B3n/01%20Transformando%20a%20%C3%A1gil%20V_1_1_0.md) · antecedente: [V_1_0_0](../docs/02%20Planificaci%C3%B3n/01%20Transformando%20a%20%C3%A1gil%20V_1_0_0.md)
+- [02 Artefactos Jira V_1_1_0](../docs/02%20Planificaci%C3%B3n/02%20Artefactos%20Jira%20V_1_1_0.md) · antecedente: [V_1_0_0](../docs/02%20Planificaci%C3%B3n/02%20Artefactos%20Jira%20V_1_0_0.md)
+- [03 Registro de riesgos V_1_1_0](../docs/02%20Planificaci%C3%B3n/03%20Registro%20de%20riesgos%20V_1_1_0.md) · antecedente: [V_1_0_0](../docs/02%20Planificaci%C3%B3n/03%20Registro%20de%20riesgos%20V_1_0_0.md)
 - [04 Presupuesto del proyecto V_1_0_0](../docs/02%20Planificaci%C3%B3n/04%20Presupuesto%20del%20proyecto%20V_1_0_0.md)
 
 ## Implementación
@@ -93,6 +93,22 @@ La Revisión del Sprint registra como pendientes la integración en `main` y la 
 
 Independiente del Sprint 04. Escritorio cumple los umbrales en los resúmenes históricos; móvil incumple FCP/LCP y, en Registrar pedido, TBT. Faltan originales Lighthouse de otras páginas y aceptación docente de la adaptación MERN. Las evidencias originales se conservan.
 
+## Cierre
+
+Reportes de la evaluación final, con datos al 2026-12-02:
+
+- [01 Reporte de Estado V_1_0_0](04%20Cierre/01%20Reporte%20de%20Estado%20V_1_0_0.md) — estado al 2026-12-02 frente al periodo anterior
+- [02 Reporte de Variación V_1_0_0](04%20Cierre/02%20Reporte%20de%20Variaci%C3%B3n%20V_1_0_0.md) — cronograma, costo, calidad y diferencias entre Jira y Git
+- [03 Reporte de Análisis de Valor Ganado - EVM V_1_0_0](04%20Cierre/03%20Reporte%20de%20An%C3%A1lisis%20de%20Valor%20Ganado%20-%20EVM%20V_1_0_0.md) — PV, EV, SV y SPI; el costo real está pendiente
+- [04 Tableros de Control - Híbridos V_1_0_0](04%20Cierre/04%20Tableros%20de%20Control%20-%20H%C3%ADbridos%20V_1_0_0.md) — semáforo RAG y gráficos de desempeño
+- [05 Radiadores de Información V_1_0_0](04%20Cierre/05%20Radiadores%20de%20Informaci%C3%B3n%20V_1_0_0.md) — burndown, burnup, tablero, mood chart y retrospectivas
+- [06 Reporte Final del Proyecto V_1_0_0](04%20Cierre/06%20Reporte%20Final%20del%20Proyecto%20V_1_0_0.md) — cumplimiento del Acta, cronograma y cierre
+- [07 Reporte Final de Lecciones Aprendidas V_1_0_0](04%20Cierre/07%20Reporte%20Final%20de%20Lecciones%20Aprendidas%20V_1_0_0.md) — matriz por categorías y conclusiones
+
+## Video del proyecto
+
+- [Carpeta y requisitos del video](05%20Video%20proyecto/README.md) — pendiente de grabación
+
 ## Material auxiliar en otros
 
 Este material permite consultar procedencia, decisiones y respaldo técnico; **no se presenta como un nuevo entregable académico obligatorio**.
@@ -108,4 +124,4 @@ Este material permite consultar procedencia, decisiones y respaldo técnico; **n
 
 La procedencia anterior puede consultarse en [Implementación de main en d05baaab](https://github.com/RicardoF1/DistriRapido/tree/d05baaab1c38781d0696f63476773ca08fa6369d/docs/03%20Implementaci%C3%B3n). Los enlaces externos fijados a commits anteriores conservan sus rutas originales. Los informes Post-Sprint-1 retirados en `19d6c45` siguen enlazados a `77d7e10262183368f7f5831f0cc860722d4001aa`, sin restaurarlos como documentos vigentes.
 
-El video ≤5 minutos, la aceptación del PMV, Seguimiento y Control consolidado y Cierre global mantienen su alcance general y sus pendientes. No se atribuyen a Semana 13 ni se crean informes para aparentar cumplimiento.
+El seguimiento consolidado y el cierre están en `04 Cierre/`. El video y la aceptación formal del PMV siguen pendientes.
