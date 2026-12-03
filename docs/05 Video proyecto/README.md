@@ -8,11 +8,13 @@
 
 ## Estructura
 
-| Segmento | Duración aproximada |
-|---|---|
-| 1. Elevator pitch | ~1:14 |
-| 2. Demostración funcional | ~3:44 |
-| **Total** | **5:02** |
+| Tramo | Inicio–fin | Duración |
+|---|---|---:|
+| Elevator pitch (portada con título) | 0:00–1:14 | 1:14 |
+| Placa «Demostración funcional» | 1:14–1:16 | 0:02 |
+| Demostración funcional (9 tramos con rótulo) | 1:16–4:58 | 3:42 |
+| Cierre con integrantes y URL | 4:58–5:02 | 0:04 |
+| **Total** | | **5:02** |
 
 ## Cumplimiento de la consigna
 
@@ -20,5 +22,5 @@
 |---|---|---|
 | Formato | MP4 con audio e imagen HD (1280 × 720 o superior) | MP4, 1280 × 720 a 30 fps, audio estéreo a 48 kHz |
 | Duración | 5 minutos, con un margen de ±15 segundos | 5:02 |
-| Segmento 1 | Elevator pitch, alrededor de 1 minuto | ~1:14 |
-| Segmento 2 | Demostración funcional, alrededor de 4 minutos | ~3:44 |
+| Segmento 1 | Elevator pitch, alrededor de 1 minuto | 1:14 |
+| Segmento 2 | Demostración funcional, alrededor de 4 minutos | 3:42 (3:44 con la placa de entrada) |
