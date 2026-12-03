@@ -99,7 +99,7 @@ Reportes de la evaluación final, con datos al 2026-12-02:
 
 - [01 Reporte de Estado V_1_0_0](04%20Cierre/01%20Reporte%20de%20Estado%20V_1_0_0.md) — estado al 2026-12-02 frente al periodo anterior
 - [02 Reporte de Variación V_1_0_0](04%20Cierre/02%20Reporte%20de%20Variaci%C3%B3n%20V_1_0_0.md) — cronograma, costo, calidad y diferencias entre Jira y Git
-- [03 Reporte de Análisis de Valor Ganado - EVM V_1_0_0](04%20Cierre/03%20Reporte%20de%20An%C3%A1lisis%20de%20Valor%20Ganado%20-%20EVM%20V_1_0_0.md) — PV, EV, SV y SPI; el costo real está pendiente
+- [03 Reporte de Análisis de Valor Ganado - EVM V_1_0_0](04%20Cierre/03%20Reporte%20de%20An%C3%A1lisis%20de%20Valor%20Ganado%20-%20EVM%20V_1_0_0.md) — PV, EV, AC, SPI, CPI y EAC
 - [04 Tableros de Control - Híbridos V_1_0_0](04%20Cierre/04%20Tableros%20de%20Control%20-%20H%C3%ADbridos%20V_1_0_0.md) — semáforo RAG y gráficos de desempeño
 - [05 Radiadores de Información V_1_0_0](04%20Cierre/05%20Radiadores%20de%20Informaci%C3%B3n%20V_1_0_0.md) — burndown, burnup, tablero, mood chart y retrospectivas
 - [06 Reporte Final del Proyecto V_1_0_0](04%20Cierre/06%20Reporte%20Final%20del%20Proyecto%20V_1_0_0.md) — cumplimiento del Acta, cronograma y cierre
@@ -124,4 +124,4 @@ Este material permite consultar procedencia, decisiones y respaldo técnico; **n
 
 La procedencia anterior puede consultarse en [Implementación de main en d05baaab](https://github.com/RicardoF1/DistriRapido/tree/d05baaab1c38781d0696f63476773ca08fa6369d/docs/03%20Implementaci%C3%B3n). Los enlaces externos fijados a commits anteriores conservan sus rutas originales. Los informes Post-Sprint-1 retirados en `19d6c45` siguen enlazados a `77d7e10262183368f7f5831f0cc860722d4001aa`, sin restaurarlos como documentos vigentes.
 
-El seguimiento consolidado y el cierre están en `04 Cierre/`. El video y la aceptación formal del PMV siguen pendientes.
+El seguimiento consolidado y el cierre están en `04 Cierre/`. El video sigue pendiente de grabación. La aceptación del PMV desplegado por el equipo se tratará en la reunión de cierre, programada para el 2026-12-03 a las 20:00 por Google Meet. No consta una aceptación formal de DistriRápido S.A.C.

@@ -30,27 +30,33 @@ Captura real del informe de Jira del Sprint 3, añadida al repositorio el 2026-1
 
 ## 4. Mood Chart (Estado de Ánimo del Equipo)
 
-No se midió el estado de ánimo durante los sprints. La tabla se completará con las respuestas del equipo, recogidas de forma retrospectiva. Fecha real de recolección: ⏳ PENDIENTE. Escala: 😀 bien, 😐 regular, 😟 mal.
+No se midió el estado de ánimo durante los sprints. Los valores son una estimación retrospectiva de memoria, validada por los 5 integrantes el 2026-12-03. Escala de 1 (peor) a 5 (mejor).
 
 | Integrante / Rol | Sprint 1 | Sprint 2 | Sprint 3 | Sprint Final |
 |---|---|---|---|---|
-| Rupay Chira, Rosalyn Exkra — Líder / Scrum Master | ⏳ PENDIENTE | ⏳ PENDIENTE | ⏳ PENDIENTE | ⏳ PENDIENTE |
-| Flores Toribio, Ricardo Miguel — Desarrollador | ⏳ PENDIENTE | ⏳ PENDIENTE | ⏳ PENDIENTE | ⏳ PENDIENTE |
-| Janampa Navarro, Clinton — Desarrollador (DevOps y calidad) | ⏳ PENDIENTE | ⏳ PENDIENTE | ⏳ PENDIENTE | ⏳ PENDIENTE |
-| Albornoz Quiliano, José Antonio — Desarrollador (calidad y usabilidad) | ⏳ PENDIENTE | ⏳ PENDIENTE | ⏳ PENDIENTE | ⏳ PENDIENTE |
-| Veliz De La Cruz, Carlos Adrián — Desarrollador (calidad y usabilidad) | ⏳ PENDIENTE | ⏳ PENDIENTE | ⏳ PENDIENTE | ⏳ PENDIENTE |
+| Rupay Chira, Rosalyn Exkra — Líder / Scrum Master | 4 | 4 | 4 | 5 |
+| Flores Toribio, Ricardo Miguel — Desarrollador | 4 | 3 | 4 | 5 |
+| Janampa Navarro, Clinton — Desarrollador (DevOps y calidad) | 4 | 4 | 3 | 5 |
+| Albornoz Quiliano, José Antonio — Desarrollador (calidad y usabilidad) | 4 | 4 | 3 | 4 |
+| Veliz De La Cruz, Carlos Adrián — Desarrollador (calidad y usabilidad) | 4 | 3 | 4 | 5 |
+| **Media del equipo** | **4.0** | **3.6** | **3.6** | **4.8** |
 
-**Interpretación del clima laboral:** ⏳ PENDIENTE (depende de las respuestas).
+**Interpretación del clima laboral:** todos empezaron en 4. La media bajó a 3.6 en los Sprints 2 y 3, con dos integrantes en 3 en cada uno, y cerró en 4.8, su valor más alto. Nadie marcó menos de 3. Las bajadas coinciden con los cierres en bloque del 09/10 y del 07/11; no se registró su causa.
 
 ## 5. Tableros de Retrospectiva
 
-- **Evidencia:** retrospectivas documentadas del [Sprint 1](../03%20Implementaci%C3%B3n/Sprint%2001/04%20Retrospectiva%20del%20Sprint%20V_1_0_0.md), [Sprint 2](../03%20Implementaci%C3%B3n/Sprint%2002/04%20Retrospectiva%20del%20Sprint%20V_1_1_0.md), [Sprint 3](../03%20Implementaci%C3%B3n/Sprint%2003/02%20Retrospectiva%20del%20Sprint%20V_1_1_0.md) y [Sprint 4](../03%20Implementaci%C3%B3n/Sprint%2004/02%20Retrospectiva%20del%20Sprint%20V_1_0_0.md). Las de los Sprints 1 y 2 se elaboraron a partir de evidencias y no acreditan una reunión. Captura de un tablero de retrospectiva: ⏳ PENDIENTE (el Sprint 1 menciona una versión en Confluence que no está en el repositorio).
-- **Lo que funcionó bien:** integración mediante ramas y PR; pruebas automatizadas con cobertura de ramas superior al 80 %; informe técnico por historia en el Sprint 4.
-- **Oportunidades de mejora:** actualizar Jira a diario; repartir la implementación, concentrada en un integrante en el Sprint 4; no acumular las integraciones al final.
+- **Evidencia:** retrospectivas documentadas del [Sprint 1](../03%20Implementaci%C3%B3n/Sprint%2001/04%20Retrospectiva%20del%20Sprint%20V_1_0_0.md), [Sprint 2](../03%20Implementaci%C3%B3n/Sprint%2002/04%20Retrospectiva%20del%20Sprint%20V_1_1_0.md), [Sprint 3](../03%20Implementaci%C3%B3n/Sprint%2003/02%20Retrospectiva%20del%20Sprint%20V_1_1_0.md) y [Sprint 4](../03%20Implementaci%C3%B3n/Sprint%2004/02%20Retrospectiva%20del%20Sprint%20V_1_0_0.md). Las de los Sprints 1 y 2 se elaboraron a partir de evidencias y no acreditan una reunión. Retrospectiva final: respuestas de los 5 integrantes, validadas el 2026-12-03. La imagen es una tabla generada con esas respuestas, no la captura de una herramienta de retrospectiva.
+
+![Retrospectiva](img/retrospectiva-final.svg)
+
+- **Lo que funcionó bien:** integración mediante ramas y PR; pruebas automatizadas con cobertura de ramas superior al 80 %; informe técnico por historia en el Sprint 4. *Retrospectiva final:* integración tecnológica y arquitectura del sistema; comunicación y trabajo colaborativo; implementación de funcionalidades y pruebas; integración de los componentes; colaboración para resolver problemas técnicos.
+- **Oportunidades de mejora:** actualizar Jira a diario; repartir la implementación, concentrada en un integrante en el Sprint 4; no acumular las integraciones al final. *Retrospectiva final:* planificación de los tiempos de desarrollo; seguimiento oportuno de las actividades; cobertura de pruebas del sistema; coordinación de las dependencias técnicas; distribución de la carga de trabajo.
 - **Acciones implementadas:** E2E en tres navegadores con `tests.yml`; despliegue continuo con `deploy-production.yml`; roles del equipo en el README; US-024 para la deuda de entregas no realizadas.
+- **Acciones acordadas en la retrospectiva final:** definir la arquitectura desde el primer sprint; mantener reuniones periódicas; realizar pruebas desde el inicio; documentar los cambios continuamente; asignar responsabilidades según las capacidades del equipo.
 
 ---
 
 | Versión | Fecha | Cambio |
 |---|---|---|
 | V_1_0_0 | 2026-12-02 | Versión inicial. |
+| V_1_0_0 (actualización) | 2026-12-03 | Mood chart y retrospectiva final con las respuestas del equipo (03/12), con imagen de la tabla. |
