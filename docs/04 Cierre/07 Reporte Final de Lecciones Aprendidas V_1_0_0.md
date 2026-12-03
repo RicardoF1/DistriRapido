@@ -32,7 +32,7 @@ A partir de los datos de Git, Jira y GitHub Actions:
 
 **Acuerdos:**
 
-1. Ricardo Flores cierra HGR-43 en Jira el 2026-12-03, tras revisar las evidencias: [PR #38](https://github.com/RicardoF1/DistriRapido/pull/38), commit `05d7cdb` y despliegue del 2026-12-01.
+1. Cerrar HGR-43 en Jira el 2026-12-03, tras revisar las evidencias: [PR #38](https://github.com/RicardoF1/DistriRapido/pull/38), commit `05d7cdb` y despliegue del 2026-12-01. La cerró Clinton Janampa, persona asignada, ese mismo día.
 2. Sustentación: Rosalyn Rupay expone la gestión y el cierre; Ricardo Flores hace la demostración; José Albornoz y Carlos Véliz explican la integración y las funcionalidades del sistema.
 3. Ensayo final el 2026-12-03 a las 20:00, por Google Meet.
 4. El video MP4 se sube el 2026-12-03 a `docs/05 Video proyecto`.
@@ -49,3 +49,4 @@ A partir de los datos de Git, Jira y GitHub Actions:
 |---|---|---|
 | V_1_0_0 | 2026-12-02 | Versión inicial. |
 | V_1_0_0 (actualización) | 2026-12-03 | Reunión de cierre realizada, aceptación del PMV, acuerdos, retrospectiva final del equipo en la matriz y decisiones del equipo. |
+| V_1_0_0 (actualización) | 2026-12-03 | Acuerdo 1: HGR-43 cerrada por Clinton Janampa el 2026-12-03. |

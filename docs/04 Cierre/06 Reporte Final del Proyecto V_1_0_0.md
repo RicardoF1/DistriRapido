@@ -80,7 +80,7 @@ Las fechas reales de las épicas son las de la última integración en `main` de
 
 - **Satisfacción de los interesados (Stakeholders):** la SUS (72,0; n = 10) se aplicó a personas cercanas al equipo, no a usuarios operativos. El equipo aceptó el PMV desplegado en la reunión de cierre (2026-12-03, de 14:00 a 14:20, Google Meet, 5 integrantes). No consta una aceptación formal de DistriRápido S.A.C.
 - **Satisfacción y reconocimiento del equipo:** satisfacción final media de 4.6 sobre 5: Clinton Janampa 5 (solución tecnológica y aprendizaje), Rosalyn Rupay 5 (trabajo colaborativo y resultados), Ricardo Flores 4 (lo implementado, con oportunidades de mejora), José Albornoz 4 (resultados e integración de componentes) y Carlos Véliz 5 (aprendizaje y objetivos principales). El ánimo cerró en 4.8 de media ([Mood Chart](05%20Radiadores%20de%20Informaci%C3%B3n%20V_1_0_0.md)). Datos validados por el equipo el 2026-12-03.
-- **Transición operativa y cierre administrativo:** el despliegue es automático desde `main`, con [guía de despliegue](../otros/despliegue/Despliegue%20en%20Render%20V_1_1_0.md). Quedan por cerrar en Jira HGR-43, a cargo de Ricardo Flores y abierta el 2026-12-03, y las épicas EP-03 a EP-06, abiertas al 2026-12-02; y publicar la versión `v1.0.0-MVP`; el repositorio no tiene tags ni releases.
+- **Transición operativa y cierre administrativo:** el despliegue es automático desde `main`, con [guía de despliegue](../otros/despliegue/Despliegue%20en%20Render%20V_1_1_0.md). HGR-43 se cerró en Jira el 2026-12-03, por Clinton Janampa. Quedan por cerrar las épicas EP-03 a EP-06, abiertas al 2026-12-02, y por publicar la versión `v1.0.0-MVP`; el repositorio no tiene tags ni releases.
 
 ---
 
@@ -88,3 +88,4 @@ Las fechas reales de las épicas son las de la última integración en `main` de
 |---|---|---|
 | V_1_0_0 | 2026-12-02 | Versión inicial. |
 | V_1_0_0 (actualización) | 2026-12-03 | Costo final real, satisfacción, reunión de cierre, aceptación del PMV por el equipo y referencia al Acta vigente; causa de US-012 y sesión SUS confirmadas por el equipo. |
+| V_1_0_0 (actualización) | 2026-12-03 | HGR-43 cerrada en Jira el 2026-12-03. |
