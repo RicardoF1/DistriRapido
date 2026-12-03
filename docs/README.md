@@ -107,7 +107,7 @@ Reportes de la evaluación final, con datos al 2026-12-02:
 
 ## Video del proyecto
 
-- [Carpeta y requisitos del video](05%20Video%20proyecto/README.md) — pendiente de grabación
+- [Carpeta y requisitos del video](05%20Video%20proyecto/README.md) — entregado el 2026-12-03
 
 ## Material auxiliar en otros
 
@@ -124,4 +124,4 @@ Este material permite consultar procedencia, decisiones y respaldo técnico; **n
 
 La procedencia anterior puede consultarse en [Implementación de main en d05baaab](https://github.com/RicardoF1/DistriRapido/tree/d05baaab1c38781d0696f63476773ca08fa6369d/docs/03%20Implementaci%C3%B3n). Los enlaces externos fijados a commits anteriores conservan sus rutas originales. Los informes Post-Sprint-1 retirados en `19d6c45` siguen enlazados a `77d7e10262183368f7f5831f0cc860722d4001aa`, sin restaurarlos como documentos vigentes.
 
-El seguimiento consolidado y el cierre están en `04 Cierre/`. El video sigue pendiente de grabación. El equipo aceptó el PMV desplegado en la reunión de cierre del 2026-12-03 (de 14:00 a 14:20, Google Meet). No consta una aceptación formal de DistriRápido S.A.C.
+El seguimiento consolidado y el cierre están en `04 Cierre/`. El video se entregó el 2026-12-03. El equipo aceptó el PMV desplegado en la reunión de cierre del 2026-12-03 (de 14:00 a 14:20, Google Meet). No consta una aceptación formal de DistriRápido S.A.C.

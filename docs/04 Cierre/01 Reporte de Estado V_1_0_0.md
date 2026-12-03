@@ -30,7 +30,7 @@
 
 ## 4. Proyección (Look Ahead)
 
-- **Logros/Entregables planificados para el próximo periodo (hasta el 2026-12-04):** siete documentos de cierre, versionado de documentos previos, video de 5 minutos y sustentación de 20 minutos.
+- **Logros/Entregables planificados para el próximo periodo (hasta el 2026-12-04):** siete documentos de cierre, versionado de documentos previos, video de 5 minutos (entregado el 2026-12-03) y sustentación de 20 minutos.
 - **Costos planificados para el próximo periodo:** S/ 0.00 en la línea base (el PV ya es el 100 % del BAC). Las 24 h de cierre declaradas por el equipo ya están en el AC.
 
 ## 5. Riesgos, Incidentes y Comentarios
@@ -45,3 +45,4 @@
 |---|---|---|
 | V_1_0_0 | 2026-12-02 | Versión inicial. |
 | V_1_0_0 (actualización) | 2026-12-03 | Costos del periodo con las horas del equipo; causa de US-012 confirmada por el equipo; responsable del cierre de HGR-43. |
+| V_1_0_0 (actualización) | 2026-12-03 | Video del proyecto entregado el 2026-12-03. |

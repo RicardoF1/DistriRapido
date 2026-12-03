@@ -2,13 +2,23 @@
 
 # Video del proyecto
 
-**Estado al 2026-12-03:** el video aún no está en el repositorio. Se guardará en esta carpeta como `DistriRapido video final.mp4`.
+**Estado:** entregado el 2026-12-03.
 
-| Requisito de la consigna | Valor |
+**Archivo:** [DistriRapido video final.mp4](DistriRapido%20video%20final.mp4) (10.7 MB).
+
+## Estructura
+
+| Segmento | Duración aproximada |
 |---|---|
-| Formato | MP4 con audio e imagen HD (1280 × 720 o superior) |
-| Duración | 5 minutos, con un margen de ±15 segundos |
-| Segmento 1 | Elevator pitch, alrededor de 1 minuto: problema, solución, propuesta de valor y público objetivo |
-| Segmento 2 | Demostración funcional, alrededor de 4 minutos, con flujos reales de usuario |
+| 1. Elevator pitch | ~1:14 |
+| 2. Demostración funcional | ~3:44 |
+| **Total** | **5:02** |
 
-GitHub rechaza archivos de más de 100 MB. Un video de 5 minutos a 2 Mbps ocupa unos 75 MB.
+## Cumplimiento de la consigna
+
+| Requisito | Consigna | Video entregado |
+|---|---|---|
+| Formato | MP4 con audio e imagen HD (1280 × 720 o superior) | MP4, 1280 × 720 a 30 fps, audio estéreo a 48 kHz |
+| Duración | 5 minutos, con un margen de ±15 segundos | 5:02 |
+| Segmento 1 | Elevator pitch, alrededor de 1 minuto | ~1:14 |
+| Segmento 2 | Demostración funcional, alrededor de 4 minutos | ~3:44 |

@@ -160,7 +160,7 @@ INEI se ofrece con referencia provisional a límites 2023; los metadatos interno
 
 ## Video explicativo
 
-El video del proyecto (≈ 5 minutos: elevator pitch de 1 minuto y demostración técnica de 4 minutos, en `.mp4`) es un entregable de la evaluación final de la Semana 16 y se aloja en `docs/05 Video proyecto/`. Está pendiente de grabación: [Fase 05](#fase-05-video-del-proyecto).
+El video del proyecto, entregable de la evaluación final de la Semana 16, se entregó el 2026-12-03: [DistriRapido video final.mp4](docs/05%20Video%20proyecto/DistriRapido%20video%20final.mp4) (MP4, 1280 × 720, 5:02). Tiene un elevator pitch de ~1:14 y una demostración funcional de ~3:44. Detalles en la [Fase 05](#fase-05-video-del-proyecto).
 
 ## Fase 01: Inicio del Proyecto
 
@@ -281,7 +281,7 @@ Documentos previos actualizados al cierre: [Reglas de negocio V_1_3_0](docs/01%2
 
 ## Fase 05: Video del Proyecto
 
-- [Carpeta y requisitos del video](docs/05%20Video%20proyecto/README.md) — pendiente de grabación
+- [Carpeta y requisitos del video](docs/05%20Video%20proyecto/README.md) — entregado el 2026-12-03
 
 ## Índice completo del material de soporte
 
