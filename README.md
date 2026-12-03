@@ -46,7 +46,7 @@ El PMV prioriza centralizar usuarios, pedidos, vehículos y conductores y permit
 
 ## Estado vigente e historia
 
-Estado sobre `main` al 2026-12-02 (`fa9680b`). Repositorio público. Los tres workflows obligatorios (`ci.yml`, `tests.yml` y `deploy-production.yml`) están en verde y el sistema está desplegado en **https://distrirapido.onrender.com**. Los resultados de sprints anteriores enlazados son históricos.
+Estado sobre `main` al 2026-12-03 (`60085ed`). Repositorio público. Los tres workflows obligatorios (`ci.yml`, `tests.yml` y `deploy-production.yml`) están en verde y el sistema está desplegado en **https://distrirapido.onrender.com**. Los resultados de sprints anteriores enlazados son históricos.
 
 | Incremento | Evidencia y límite |
 |---|---|
@@ -263,15 +263,15 @@ Ocho optimizaciones documentadas con antes/después y estimación SWDM v4. Los r
 
 [Índice documental y procedencia del material auxiliar](docs/README.md) · [Informe histórico de adecuación y pendientes](docs/otros/INFORME-EVALUACION-TP2.md).
 
-El seguimiento y control consolidado está en los reportes de cierre (Fase 04). La aceptación formal del PMV sigue pendiente.
+El seguimiento y control consolidado está en los reportes de cierre (Fase 04). El equipo aceptó el PMV desplegado en la reunión de cierre del 2026-12-03 (de 14:00 a 14:20, Google Meet). No consta una aceptación formal de DistriRápido S.A.C.
 
 ## Fase 04: Cierre del Proyecto
 
-Siete reportes de la evaluación final, con datos de Git, GitHub Actions y Jira al 2026-12-02. Cada uno enlaza de vuelta a este README. Los datos que dependen del equipo figuran como `⏳ PENDIENTE`.
+Siete reportes de la evaluación final, con datos de Git, GitHub Actions y Jira al 2026-12-02. Cada uno enlaza de vuelta a este README. Las horas, el mood chart, la satisfacción y la retrospectiva final son una estimación retrospectiva del equipo, validada por sus 5 integrantes el 2026-12-03.
 
 - [01 Reporte de Estado V_1_0_0](docs/04%20Cierre/01%20Reporte%20de%20Estado%20V_1_0_0.md) — estado al 2026-12-02 frente al periodo anterior
 - [02 Reporte de Variación V_1_0_0](docs/04%20Cierre/02%20Reporte%20de%20Variaci%C3%B3n%20V_1_0_0.md) — cronograma, costo, calidad y diferencias entre Jira y Git
-- [03 Reporte de Análisis de Valor Ganado - EVM V_1_0_0](docs/04%20Cierre/03%20Reporte%20de%20An%C3%A1lisis%20de%20Valor%20Ganado%20-%20EVM%20V_1_0_0.md) — PV, EV, SV y SPI; el costo real está pendiente
+- [03 Reporte de Análisis de Valor Ganado - EVM V_1_0_0](docs/04%20Cierre/03%20Reporte%20de%20An%C3%A1lisis%20de%20Valor%20Ganado%20-%20EVM%20V_1_0_0.md) — PV, EV, AC, SPI, CPI y EAC
 - [04 Tableros de Control - Híbridos V_1_0_0](docs/04%20Cierre/04%20Tableros%20de%20Control%20-%20H%C3%ADbridos%20V_1_0_0.md) — semáforo RAG y gráficos de desempeño
 - [05 Radiadores de Información V_1_0_0](docs/04%20Cierre/05%20Radiadores%20de%20Informaci%C3%B3n%20V_1_0_0.md) — burndown, burnup, tablero, mood chart y retrospectivas
 - [06 Reporte Final del Proyecto V_1_0_0](docs/04%20Cierre/06%20Reporte%20Final%20del%20Proyecto%20V_1_0_0.md) — cumplimiento del Acta, cronograma y cierre

@@ -152,7 +152,7 @@ El registro deberá mantenerse como un artefacto vivo y actualizarse conforme av
 
 ## 9.1. Estado de los riesgos al cierre (V_1_1_0)
 
-Estado al 2026-12-02 según la evidencia del repositorio. Las probabilidades e impactos de la sección 4 son los del 17/09 y no se reevaluaron.
+Estado al 2026-12-02 según la evidencia del repositorio. Las probabilidades e impactos de la sección 4 son los del 17/09. El 2026-12-03 el equipo reevaluó RSK-10 y valoró RSK-13 y RSK-14. Sus valoraciones se llevan a la escala de la sección 3: en probabilidad, Baja = 2, Media = 3 y Alta = 4; en impacto, Media = Moderado (3) y Alta = Mayor (4).
 
 | ID | Estado | Evidencia |
 |---|---|---|
@@ -165,7 +165,7 @@ Estado al 2026-12-02 según la evidencia del repositorio. Las probabilidades e i
 | RSK-07 | En seguimiento | Producción en el plan Free de Render |
 | RSK-08 | En seguimiento | Migraciones de Prisma versionadas y aplicadas por `deploy-production.yml` |
 | RSK-09 | **Materializado** | Bloques y pruebas duplicadas al integrar HGR-33 (retrospectiva del Sprint 3) |
-| RSK-10 | ⏳ PENDIENTE | Lo valora el equipo; no hay evidencia escrita |
+| RSK-10 | En seguimiento; reevaluado | Valoración del equipo del 2026-12-03: probabilidad Media (3) × impacto Mayor (4) = **12 (Media)**, frente a 4 × 3 = 12 en la matriz original. No hay otra evidencia escrita |
 | RSK-11 | **Materializado en parte** | EP-04 terminó 15 días después de lo planificado |
 | RSK-12 | En seguimiento | Los indicadores sin datos se muestran como «Sin datos suficientes» (US-022) |
 
@@ -173,8 +173,8 @@ Estado al 2026-12-02 según la evidencia del repositorio. Las probabilidades e i
 
 | ID | Descripción | Prob. / Imp. | Respuesta |
 |---|---|---|---|
-| RSK-13 | Vulnerabilidades publicadas en dependencias que bloquean la CI (`npm audit --audit-level=high`) | ⏳ PENDIENTE (equipo) | En seguimiento. PR #39 y [PR #40](https://github.com/RicardoF1/DistriRapido/pull/40) (`ws` 8.23.1), integrados. Al 2026-12-02 quedan 0 avisos altos y 31 moderados |
-| RSK-14 | Arranque en frío de Render durante una demostración | ⏳ PENDIENTE (equipo) | Despertar web, API y OSRM antes de empezar |
+| RSK-13 | Vulnerabilidades publicadas en dependencias que bloquean la CI (`npm audit --audit-level=high`) | 3 × 3 = **9 (Media)** | En seguimiento. PR #39 y [PR #40](https://github.com/RicardoF1/DistriRapido/pull/40) (`ws` 8.23.1), integrados. Al 2026-12-02 quedan 0 avisos altos y 31 moderados |
+| RSK-14 | Arranque en frío de Render durante una demostración | 4 × 4 = **16 (Alta)**. El equipo propuso probabilidad Baja; se ajustó a Alta porque el plan gratuito duerme cada servicio tras 15 minutos sin tráfico y el arranque en frío apareció en cada comprobación (hasta 49 s en la web) | Despertar web, API y OSRM antes de empezar |
 
 ---
 
@@ -184,6 +184,7 @@ Estado al 2026-12-02 según la evidencia del repositorio. Las probabilidades e i
 |---|---|---|
 | **1.0.0** | 17/09/2026 | Creación inicial del Registro de Riesgos con matriz cuantitativa, mitigación, contingencia, responsables, priorización y trazabilidad con la arquitectura. |
 | **1.1.0** | 02/12/2026 | Añade el estado de los 12 riesgos al cierre y los riesgos RSK-13 y RSK-14. La matriz original no se modifica. |
+| **1.1.0 (actualización)** | 03/12/2026 | Valoración del equipo de RSK-10, RSK-13 y RSK-14. |
 
 ---
 

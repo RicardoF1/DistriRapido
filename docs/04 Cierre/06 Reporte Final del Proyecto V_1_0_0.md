@@ -2,7 +2,7 @@
 
 # Reporte Final del Proyecto (Final Project Report)
 
-- **Proyecto:** Huancayo GreenRoute Logistics (HGR) — sistema DistriRapido | **Fecha de Cierre:** 2026-12-04 (evaluación final prevista; datos al corte del 2026-12-02) | **Versión:** 1.0.0
+- **Proyecto:** Huancayo GreenRoute Logistics (HGR) — sistema DistriRapido | **Fecha de Cierre:** 2026-12-04 (evaluación final prevista; datos al corte del 2026-12-02; datos del equipo validados el 2026-12-03) | **Versión:** 1.0.0
 
 ## 1. Descripción General del Proyecto
 
@@ -26,16 +26,18 @@ Según el [Acta de Constitución](../01%20Inicio/02.%20Acta%20de%20Constituci%C3
 | Reducir la distancia ≥ 15 % y ≥ 90 % de entregas en ventana | No medido | Sin pruebas con esa métrica en el repositorio |
 | Modo conductor PWA | Cumplido en parte | Panel web del conductor (US-016 a US-018); no es una PWA instalable |
 
+El [Acta de Constitución](../01%20Inicio/02.%20Acta%20de%20Constituci%C3%B3n%20V_1_0_0.md) se mantiene en su versión vigente. Las variaciones frente a sus objetivos y criterios se registran en esta tabla y en el resto de este reporte; no consta un cambio de alcance aprobado.
+
 - **Variaciones, causas y su impacto:**
-  - *Trabajo adaptativo:* 105 de 118 SP integrados (89.0 %). US-012 (13 SP) no se entregó: no consta la aprobación de la función objetivo que exigía el diseño (causa por validar con el equipo). Se añadió US-024 (5 SP).
+  - *Trabajo adaptativo:* 105 de 118 SP integrados (89.0 %). US-012 (13 SP) no se cumplió: según el equipo, se priorizó OSRM como alternativa funcional por la complejidad del algoritmo genético y el tiempo disponible; el algoritmo queda como mejora futura. Se añadió US-024 (5 SP).
   - *Trabajo predictivo:* Acta, presupuesto, riesgos y documentos de inicio elaborados. No se emitieron un Plan de Gestión ni un cronograma como documentos propios; las fechas de las épicas en Jira hicieron de cronograma.
   - *Impacto:* el producto planifica con heurísticas, pero no acredita el objetivo de optimización que da título al proyecto.
 
 ### 2.2 Calidad
 
 - **Requisitos y criterios de aceptación:** criterios BDD por historia, definición de terminado global y cobertura de ramas ≥ 80 %.
-- **Resultados de verificación y validación:** 673 pruebas de backend, 170 de integración y 481 de frontend aprobadas al 2026-12-01; E2E en Chromium, Firefox y WebKit en GitHub Actions; SonarQube OK y axe sin violaciones en el Sprint 3 (2026-11-07). Evaluación SUS: 72,0 con n = 10 (intervalo de confianza del 95 %: 61,2 a 82,8); ⏳ PENDIENTE: el equipo verifica el entorno y la hora de la sesión.
-- **Requisitos eximidos o variaciones:** RF-010 no cumplido; no consta una exención aprobada. No consta otra ejecución de SonarQube sobre el código final. El aviso alto de `ws` se corrigió el 2026-12-02 ([PR #40](https://github.com/RicardoF1/DistriRapido/pull/40)); quedan 31 avisos moderados de dependencias.
+- **Resultados de verificación y validación:** 673 pruebas de backend, 170 de integración y 481 de frontend aprobadas al 2026-12-01; E2E en Chromium, Firefox y WebKit en GitHub Actions; SonarQube OK y axe sin violaciones en el Sprint 3 (2026-11-07). Evaluación SUS: 72,0 con n = 10 (intervalo de confianza del 95 %: 61,2 a 82,8); El responsable de la prueba confirmó el entorno (Render) y la hora (2026-11-19, de 21:15 a 21:49); el CSV de respuestas no tiene marcas de hora.
+- **Requisitos eximidos o variaciones:** RF-010 no cumplido; no consta una exención aprobada y el equipo declaró US-012 no cumplida el 2026-12-03. No consta otra ejecución de SonarQube sobre el código final. El aviso alto de `ws` se corrigió el 2026-12-02 ([PR #40](https://github.com/RicardoF1/DistriRapido/pull/40)); quedan 31 avisos moderados de dependencias.
 
 ### 2.3 Cronograma
 
@@ -58,8 +60,8 @@ Las fechas reales de las épicas son las de la última integración en `main` de
 ### 2.4 Costo
 
 - **Presupuesto aprobado (y rango de tolerancia):** BAC de S/ 17,379.09 más S/ 2,085.49 de contingencia (12 %), total S/ 19,464.58. No se definió otro rango de tolerancia. El presupuesto empresarial del Acta (S/ 500,000) es una referencia de la consigna, no la línea base.
-- **Costo final real del proyecto:** ⏳ PENDIENTE (horas reales, hosting y dominio).
-- **Análisis de variaciones e impacto:** ⏳ PENDIENTE (ver el [reporte EVM](03%20Reporte%20de%20An%C3%A1lisis%20de%20Valor%20Ganado%20-%20EVM%20V_1_0_0.md)).
+- **Costo final real del proyecto:** S/ 15,788.45: 446 h del equipo valoradas con las tarifas del presupuesto, y S/ 0.00 en hosting, dominio y servicios externos (solo planes gratuitos). Las horas son una estimación retrospectiva de memoria, validada por los 5 integrantes el 2026-12-03. Luisalcedo97, colaborador externo con un commit puntual en US-005, no tiene horas en el AC.
+- **Análisis de variaciones e impacto:** CV −S/ 324.01 y CPI 0.979. El costo real es S/ 1,590.64 menor que el BAC, pero el valor ganado también es menor porque falta US-012. No se usó la contingencia. Completar US-012 con el desempeño actual costaría S/ 17,985.23 (EAC), dentro de la reserva. Detalle en el [reporte EVM](03%20Reporte%20de%20An%C3%A1lisis%20de%20Valor%20Ganado%20-%20EVM%20V_1_0_0.md).
 
 ## 3. Resumen de Riesgos, Incidentes e Impedimentos
 
@@ -67,8 +69,8 @@ Las fechas reales de las épicas son las de la última integración en `main` de
 |---|---|---|---|
 | RSK-01 Dificultades con el algoritmo genético | Riesgo materializado | US-012 sin entregar (13 SP) | La contingencia prevista era una heurística temporal; US-011 ofrece órdenes heurísticos, pero el algoritmo no llegó después |
 | RSK-09 Conflictos de integración | Riesgo materializado | Bloques y pruebas duplicados al integrar HGR-33 | Reconciliación manual y pruebas (Sprint 3) |
-| RSK-14 Arranque en frío de Render (añadido al cierre) | Riesgo en seguimiento | El plan gratuito duerme cada servicio tras 15 minutos sin tráfico | Abrir la URL 5 minutos antes de cada demostración |
-| RSK-13 Dependencias vulnerables (añadido al cierre) | Riesgo en seguimiento | Avisos altos en dependencias; el último, `ws`, el 02/12. Quedan 31 moderados | `npm audit` en la CI, PR #39 y PR #40 (`ws` 8.23.1) |
+| RSK-14 Arranque en frío de Render (añadido al cierre) | Riesgo en seguimiento (severidad 16, Alta) | El plan gratuito duerme cada servicio tras 15 minutos sin tráfico | Abrir la URL 5 minutos antes de cada demostración |
+| RSK-13 Dependencias vulnerables (añadido al cierre) | Riesgo en seguimiento (severidad 9, Media) | Avisos altos en dependencias; el último, `ws`, el 02/12. Quedan 31 moderados | `npm audit` en la CI, PR #39 y PR #40 (`ws` 8.23.1) |
 | S2-I02 Filtro que rechazaba «En preparación» | Impedimento | Consulta limitada de pedidos | El filtro acepta cualquier estado desde US-024 |
 | S2-I06 Permiso de redistribución de datos del INEI | Impedimento | La cobertura privada no puede publicarse | Datos fuera de Git; permiso sin confirmar |
 | Fallos del primer despliegue | Incidente | Dos ejecuciones de deploy en rojo | PR #33 y #34 |
@@ -76,12 +78,13 @@ Las fechas reales de las épicas son las de la última integración en `main` de
 
 ## 4. Evaluación del Éxito y Cierre
 
-- **Satisfacción de los interesados (Stakeholders):** la única medición disponible es la SUS (72,0; n = 10), aplicada a personas cercanas al equipo y no a usuarios operativos. Aceptación formal del cierre: ⏳ PENDIENTE (no hay acta ni encuesta).
-- **Satisfacción y reconocimiento del equipo:** ⏳ PENDIENTE (depende del mood chart y de la reunión de cierre).
-- **Transición operativa y cierre administrativo:** el despliegue es automático desde `main`, con [guía de despliegue](../otros/despliegue/Despliegue%20en%20Render%20V_1_1_0.md). Quedan por cerrar HGR-43 y las épicas EP-03 a EP-06, que siguen abiertas en Jira, y publicar la versión `v1.0.0-MVP`; el repositorio no tiene tags ni releases.
+- **Satisfacción de los interesados (Stakeholders):** la SUS (72,0; n = 10) se aplicó a personas cercanas al equipo, no a usuarios operativos. El equipo aceptó el PMV desplegado en la reunión de cierre (2026-12-03, de 14:00 a 14:20, Google Meet, 5 integrantes). No consta una aceptación formal de DistriRápido S.A.C.
+- **Satisfacción y reconocimiento del equipo:** satisfacción final media de 4.6 sobre 5: Clinton Janampa 5 (solución tecnológica y aprendizaje), Rosalyn Rupay 5 (trabajo colaborativo y resultados), Ricardo Flores 4 (lo implementado, con oportunidades de mejora), José Albornoz 4 (resultados e integración de componentes) y Carlos Véliz 5 (aprendizaje y objetivos principales). El ánimo cerró en 4.8 de media ([Mood Chart](05%20Radiadores%20de%20Informaci%C3%B3n%20V_1_0_0.md)). Datos validados por el equipo el 2026-12-03.
+- **Transición operativa y cierre administrativo:** el despliegue es automático desde `main`, con [guía de despliegue](../otros/despliegue/Despliegue%20en%20Render%20V_1_1_0.md). Quedan por cerrar en Jira HGR-43, a cargo de Ricardo Flores y abierta el 2026-12-03, y las épicas EP-03 a EP-06, abiertas al 2026-12-02; y publicar la versión `v1.0.0-MVP`; el repositorio no tiene tags ni releases.
 
 ---
 
 | Versión | Fecha | Cambio |
 |---|---|---|
 | V_1_0_0 | 2026-12-02 | Versión inicial. |
+| V_1_0_0 (actualización) | 2026-12-03 | Costo final real, satisfacción, reunión de cierre, aceptación del PMV por el equipo y referencia al Acta vigente; causa de US-012 y sesión SUS confirmadas por el equipo. |

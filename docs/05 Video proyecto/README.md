@@ -2,7 +2,7 @@
 
 # Video del proyecto
 
-⏳ PENDIENTE: el equipo graba el video y lo guarda en esta carpeta como `DistriRapido video final.mp4`.
+**Estado al 2026-12-03:** el video aún no está en el repositorio. Se guardará en esta carpeta como `DistriRapido video final.mp4`.
 
 | Requisito de la consigna | Valor |
 |---|---|

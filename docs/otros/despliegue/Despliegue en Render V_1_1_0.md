@@ -155,7 +155,7 @@ La base de producción empieza vacía. Antes de la demostración hay que registr
 | #3 | `167d918` (manual) | Falló en la verificación | El despliegue fue correcto, pero `read` fallaba porque la salida de `curl` no terminaba en salto de línea. Corregido en el [PR #34](https://github.com/RicardoF1/DistriRapido/pull/34) |
 | #4 | `073264b` | **Verde** | Construcción, migraciones, despliegue y verificación de la URL pública: `/`, `/login`, `/api/health` y la cobertura respondieron 200 con TTFB de 0,20 a 0,27 s |
 
-Después hubo despliegues en verde el 2026-11-20 (`0bde50c` y `18200bd`), el 2026-12-01 (`05d7cdb`, US-024) y el 2026-12-02 (`fa9680b`, PR #40). Tras este último, `GET /api/health` confirmó `fa9680b` y `database: up`.
+Después hubo despliegues en verde el 2026-11-20 (`0bde50c` y `18200bd`), el 2026-12-01 (`05d7cdb`, US-024) y el 2026-12-02 (`fa9680b`, PR #40, y `60085ed`, PR #41). Tras este último, `GET /api/health` confirmó `60085ed` y `database: up`.
 
 ---
 
@@ -164,5 +164,6 @@ Después hubo despliegues en verde el 2026-11-20 (`0bde50c` y `18200bd`), el 202
 | V_1_0_0 | 2026-11-19 | Versión inicial de la guía. |
 | V_1_0_0 (actualización) | 2026-11-19 | Se registran la URL y la región reales, la visibilidad de las imágenes, el tipo de token que acepta Render, el cambio en la verificación del PBF de OSRM y el historial del primer despliegue. |
 | V_1_1_0 | 2026-12-02 | Añade `JWT_EXPIRES_IN`, los tiempos de arranque en frío medidos, el estado de `TRUST_PROXY`, el vencimiento de la base y los despliegues posteriores. |
+| V_1_1_0 (actualización) | 2026-12-03 | Añade el despliegue de `60085ed` (PR #41). |
 
 [← Volver al README principal](../../../README.md)
