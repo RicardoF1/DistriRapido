@@ -19,7 +19,7 @@
 | Costo global | Predictivo | 🟢 Verde | CPI 0.979 (97.9 %); AC S/ 15,788.45 frente a un BAC de S/ 17,379.09 |
 | EP-01 Usuarios y acceso | Adaptativo | 🟢 Verde | 13 de 13 SP |
 | EP-02 Pedidos y recursos | Adaptativo | 🟢 Verde | 26 de 26 SP |
-| EP-03 Generación y optimización de rutas | Adaptativo | 🔴 Rojo | 23 de 36 SP (64 %): falta US-012 |
+| EP-03 Generación y optimización de rutas | Adaptativo | 🔴 Rojo | 23 de 36 SP (64 %): falta US-012 (algoritmo genético). Alternativa operativa en producción: hasta 3 rutas con heurísticas + OSRM. Mejora futura. |
 | EP-04 Operación de entregas | Adaptativo | 🟢 Verde | 28 de 28 SP, con 15 días de retraso; US-024 añadida e integrada |
 | EP-05 Sostenibilidad e indicadores | Adaptativo | 🟢 Verde | 10 de 10 SP |
 | EP-06 Historial y trazabilidad | Adaptativo | 🟢 Verde | 5 de 5 SP |
@@ -61,3 +61,4 @@
 |---|---|---|
 | V_1_0_0 | 2026-12-02 | Versión inicial. |
 | V_1_0_0 (actualización) | 2026-12-03 | Semáforo de costo, línea de AC y gráfico de burbujas SPI frente a CPI con las horas del equipo; versión desplegada `60085ed`. |
+| V_1_0_0 (actualización) | 2026-12-03 | Observación de EP-03: alternativa operativa en producción y algoritmo genético como mejora futura. |
