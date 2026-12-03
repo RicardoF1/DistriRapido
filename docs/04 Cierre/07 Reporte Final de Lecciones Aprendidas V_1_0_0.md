@@ -2,7 +2,7 @@
 
 # Reporte Final de Lecciones Aprendidas (Final Lessons Learned Report)
 
-- **Proyecto:** Huancayo GreenRoute Logistics (HGR) — sistema DistriRapido | **Fecha de Reunión de Cierre:** programada para el 2026-12-03 a las 20:00, por Google Meet (20 minutos, 5 integrantes) | **Versión:** 1.0.0
+- **Proyecto:** Huancayo GreenRoute Logistics (HGR) — sistema DistriRapido | **Fecha de Reunión de Cierre:** 2026-12-03, de 14:00 a 14:20, por Google Meet (5 integrantes) | **Versión:** 1.0.0
 
 Esta matriz combina las cuatro retrospectivas, los registros de impedimentos y los datos de Git y Jira al 2026-12-02 con la retrospectiva final del equipo (marcada como *Retrospectiva final*), validada por los 5 integrantes el 2026-12-03 ([tabla completa](05%20Radiadores%20de%20Informaci%C3%B3n%20V_1_0_0.md)).
 
@@ -28,7 +28,14 @@ A partir de los datos de Git, Jira y GitHub Actions:
 3. **La calidad automatizada fue el punto fuerte**, con pruebas en todos los niveles y despliegue continuo, aunque llegó tarde.
 4. **Sin horas registradas no hay control de costos.** Reconstruirlas al cierre es menos fiable que anotarlas cada semana.
 
-**Reunión de cierre:** programada para el 2026-12-03 a las 20:00, por Google Meet. En ella se tratará la aceptación del PMV desplegado en https://distrirapido.onrender.com.
+**Reunión de cierre:** realizada el 2026-12-03, de 14:00 a 14:20, por Google Meet. Asistieron Clinton Janampa, Rosalyn Rupay, Ricardo Flores, José Albornoz y Carlos Véliz. El equipo aceptó el PMV desplegado en https://distrirapido.onrender.com.
+
+**Acuerdos:**
+
+1. Ricardo Flores cierra HGR-43 en Jira el 2026-12-03, tras revisar las evidencias: [PR #38](https://github.com/RicardoF1/DistriRapido/pull/38), commit `05d7cdb` y despliegue del 2026-12-01.
+2. Sustentación: Rosalyn Rupay expone la gestión y el cierre; Ricardo Flores hace la demostración; José Albornoz y Carlos Véliz explican la integración y las funcionalidades del sistema.
+3. Ensayo final el 2026-12-03 a las 20:00, por Google Meet.
+4. El video MP4 se sube el 2026-12-03 a `docs/05 Video proyecto`.
 
 **Decisiones y aportes del equipo, validados el 2026-12-03:**
 
@@ -41,4 +48,4 @@ A partir de los datos de Git, Jira y GitHub Actions:
 | Versión | Fecha | Cambio |
 |---|---|---|
 | V_1_0_0 | 2026-12-02 | Versión inicial. |
-| V_1_0_0 (actualización) | 2026-12-03 | Reunión de cierre programada, retrospectiva final del equipo en la matriz y decisiones del equipo. |
+| V_1_0_0 (actualización) | 2026-12-03 | Reunión de cierre realizada, aceptación del PMV, acuerdos, retrospectiva final del equipo en la matriz y decisiones del equipo. |

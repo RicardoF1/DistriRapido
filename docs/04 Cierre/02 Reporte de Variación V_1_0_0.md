@@ -43,7 +43,7 @@
 | V-03 | US-004 y US-005 figuran resueltas el 2026-10-09, siete días después del cierre del Sprint 1 (02/10). | La velocidad del Sprint 1 no coincide con sus fechas de cierre. | Revisar el tablero antes de cerrar el sprint. |
 | V-04 | US-006 y US-007 se cerraron en Jira el 09/10 a las 14:03; su [PR #7](https://github.com/RicardoF1/DistriRapido/pull/7) se fusionó a las 15:03. | Historia cerrada antes de integrarse. | Cerrar solo tras la fusión. |
 | V-05 | La retrospectiva del Sprint 4 da por cumplido el 19/11 el cierre de US-022 y US-023; Jira lo registra el 20/11 a las 18:29. Jira las asigna a Rupay Chira y a Albornoz Quiliano; la retrospectiva indica que las implementó Flores Toribio. | Fecha y autoría incoherentes entre fuentes. | Registrar responsable y fecha reales en Jira. |
-| V-06 | US-024 está en producción desde el 01/12, pero HGR-43 sigue en «Tareas por hacer». | Jira no refleja 5 SP entregados. | La cierra Clinton Janampa en Jira; seguía abierta el 2026-12-03. |
+| V-06 | US-024 está en producción desde el 01/12, pero HGR-43 sigue en «Tareas por hacer». | Jira no refleja 5 SP entregados. | La cierra Ricardo Flores en Jira; seguía abierta el 2026-12-03. |
 
 **Fuentes:** Jira HGR, consultado en solo lectura el 2026-12-02; Git y GitHub Actions del repositorio. No se pudo obtener el historial de cambios de Jira, así que las fechas son las de resolución.
 

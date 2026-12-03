@@ -263,7 +263,7 @@ Ocho optimizaciones documentadas con antes/después y estimación SWDM v4. Los r
 
 [Índice documental y procedencia del material auxiliar](docs/README.md) · [Informe histórico de adecuación y pendientes](docs/otros/INFORME-EVALUACION-TP2.md).
 
-El seguimiento y control consolidado está en los reportes de cierre (Fase 04). La aceptación del PMV desplegado por el equipo se tratará en la reunión de cierre, programada para el 2026-12-03 a las 20:00 por Google Meet. No consta una aceptación formal de DistriRápido S.A.C.
+El seguimiento y control consolidado está en los reportes de cierre (Fase 04). El equipo aceptó el PMV desplegado en la reunión de cierre del 2026-12-03 (de 14:00 a 14:20, Google Meet). No consta una aceptación formal de DistriRápido S.A.C.
 
 ## Fase 04: Cierre del Proyecto
 
