@@ -16,10 +16,10 @@
 
 ## 2. Información de Cronograma
 
-- **Actividades/Hitos planificados pero no completados:** EP-03 (fin planificado 2026-10-27) queda en 23 de 36 SP por US-012. El cierre de HGR-43 en Jira sigue pendiente, a cargo de Ricardo Flores.
+- **Actividades/Hitos planificados pero no completados:** EP-03 (fin planificado 2026-10-27) queda en 23 de 36 SP por US-012. HGR-43 se cerró en Jira el 2026-12-03 (Finalizada).
 - **Causa raíz de las desviaciones:** el [diseño de rutas](../otros/superpowers/specs/2026-10-29-routing-osrm-design.md) exigía aprobar la función objetivo y los parámetros antes de habilitar el algoritmo genético, y esa aprobación no consta en el repositorio. El equipo confirmó el 2026-12-03 que se priorizó OSRM como alternativa funcional por la complejidad del algoritmo genético y el tiempo disponible; el algoritmo queda como mejora futura. Además, las historias se integraron agrupadas al final de cada periodo.
 - **Impacto en próximos hitos o en la ruta crítica:** no bloquea la demostración, porque la planificación funciona con órdenes heurísticos y métricas de OSRM. Sí impide acreditar el objetivo 6.2 del Acta (algoritmo genético).
-- **Acciones correctivas o preventivas planificadas:** declarar US-012 como variación de alcance; cerrar HGR-43 en Jira (a cargo de Ricardo Flores; seguía abierta el 2026-12-03). La corrección de `ws` ya está integrada ([PR #40](https://github.com/RicardoF1/DistriRapido/pull/40)).
+- **Acciones correctivas o preventivas planificadas:** declarar US-012 como variación de alcance; cerrar HGR-43 en Jira (hecho: cerrada el 2026-12-03 por Clinton Janampa, persona asignada). La corrección de `ws` ya está integrada ([PR #40](https://github.com/RicardoF1/DistriRapido/pull/40)).
 
 ## 3. Información de Costos
 
@@ -45,4 +45,5 @@
 |---|---|---|
 | V_1_0_0 | 2026-12-02 | Versión inicial. |
 | V_1_0_0 (actualización) | 2026-12-03 | Costos del periodo con las horas del equipo; causa de US-012 confirmada por el equipo; responsable del cierre de HGR-43. |
+| V_1_0_0 (actualización) | 2026-12-03 | HGR-43 cerrada en Jira el 2026-12-03. |
 | V_1_0_0 (actualización) | 2026-12-03 | Video del proyecto entregado el 2026-12-03. |
