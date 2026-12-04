@@ -160,7 +160,7 @@ INEI se ofrece con referencia provisional a límites 2023; los metadatos interno
 
 ## Video explicativo
 
-El video del proyecto, entregable de la evaluación final de la Semana 16, se entregó el 2026-12-03: [DistriRapido video final.mp4](docs/05%20Video%20proyecto/DistriRapido%20video%20final.mp4) (MP4, 1280 × 720, 5:02). Tiene un elevator pitch de 1:14, una demostración funcional de 3:42 en 9 tramos y un cierre con los integrantes y la URL. Detalles en la [Fase 05](#fase-05-video-del-proyecto).
+El video del proyecto, entregable de la evaluación final de la Semana 16, se entregó el 2026-12-04: [DistriRapido video final.mp4](docs/05%20Video%20proyecto/DistriRapido%20video%20final.mp4) (MP4, 1920 × 1080, 5:06). Tiene un elevator pitch de 1:05 y una demostración funcional de 4:01. Detalles en la [Fase 05](#fase-05-video-del-proyecto).
 
 ## Fase 01: Inicio del Proyecto
 
@@ -281,7 +281,7 @@ Documentos previos actualizados al cierre: [Reglas de negocio V_1_3_0](docs/01%2
 
 ## Fase 05: Video del Proyecto
 
-- [Carpeta y requisitos del video](docs/05%20Video%20proyecto/README.md) — entregado el 2026-12-03
+- [Carpeta y requisitos del video](docs/05%20Video%20proyecto/README.md) — entregado el 2026-12-04
 
 ## Índice completo del material de soporte
 

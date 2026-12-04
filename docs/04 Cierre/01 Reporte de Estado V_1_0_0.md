@@ -30,7 +30,7 @@
 
 ## 4. Proyección (Look Ahead)
 
-- **Logros/Entregables planificados para el próximo periodo (hasta el 2026-12-04):** siete documentos de cierre, versionado de documentos previos, video de 5 minutos (entregado el 2026-12-03) y sustentación de 20 minutos.
+- **Logros/Entregables planificados para el próximo periodo (hasta el 2026-12-04):** siete documentos de cierre, versionado de documentos previos, video de 5 minutos (entregado el 2026-12-04) y sustentación de 20 minutos.
 - **Costos planificados para el próximo periodo:** S/ 0.00 en la línea base (el PV ya es el 100 % del BAC). Las 24 h de cierre declaradas por el equipo ya están en el AC.
 
 ## 5. Riesgos, Incidentes y Comentarios
@@ -48,3 +48,4 @@
 | V_1_0_0 (actualización) | 2026-12-03 | HGR-43 cerrada en Jira el 2026-12-03. |
 | V_1_0_0 (actualización) | 2026-12-03 | Video del proyecto entregado el 2026-12-03. |
 | V_1_0_0 (actualización) | 2026-12-04 | Nombre del proyecto unificado: DistriRapido · EcoRuta Huancayo. |
+| V_1_0_0 (actualización) | 2026-12-04 | Video del proyecto reemplazado y entregado el 2026-12-04. |
