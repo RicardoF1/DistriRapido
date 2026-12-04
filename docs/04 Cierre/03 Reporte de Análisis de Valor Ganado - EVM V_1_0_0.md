@@ -2,7 +2,7 @@
 
 # Reporte de Análisis de Valor Ganado - EVM (Earned Value Analysis Report)
 
-- **Proyecto:** Huancayo GreenRoute Logistics (HGR) — sistema DistriRapido | **Presupuesto hasta la Conclusión (BAC):** S/ 17,379.09 (contingencia de S/ 2,085.49 aparte) | **Estado General:** 🟡 retrasado en alcance (SPI 0.890); costo ligeramente por encima del valor ganado (CPI 0.979) | **Versión:** 1.0.0
+- **Proyecto:** DistriRapido · EcoRuta Huancayo (clave HGR en Jira) | **Presupuesto hasta la Conclusión (BAC):** S/ 17,379.09 (contingencia de S/ 2,085.49 aparte) | **Estado General:** 🟡 retrasado en alcance (SPI 0.890); costo ligeramente por encima del valor ganado (CPI 0.979) | **Versión:** 1.0.0
 
 **Supuestos del equipo (método de EVM).** Corte: 2026-12-02. Periodo actual: 2026-11-08 a 2026-12-02. Periodo anterior: acumulado al 2026-11-07. El BAC se reparte entre los 118 SP de la línea base: 17,379.09 / 118 = **S/ 147.2804 por SP**. El PV se reconoce en la fecha de fin planificada de cada épica (regla 0/100) y el EV, cuando la historia está integrada en `main`.
 
@@ -76,3 +76,4 @@ Con BAC = 17,379.09, EV = 15,464.44, AC = 15,788.45, SPI = 0.8898 y CPI = 0.9795
 |---|---|---|
 | V_1_0_0 | 2026-12-02 | Versión inicial. |
 | V_1_0_0 (actualización) | 2026-12-03 | Costo real con las horas del equipo: AC, CV, CPI, CSI, porcentaje gastado y EAC. Causa de US-012 confirmada por el equipo. |
+| V_1_0_0 (actualización) | 2026-12-04 | Nombre del proyecto unificado: DistriRapido · EcoRuta Huancayo. |

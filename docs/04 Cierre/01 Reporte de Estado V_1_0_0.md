@@ -2,7 +2,7 @@
 
 # Reporte de Estado del Proyecto (Status Report)
 
-- **Proyecto:** Huancayo GreenRoute Logistics (HGR) — Plataforma web con Algoritmo Genético para optimizar rutas sostenibles de última milla en Huancayo (sistema DistriRapido)
+- **Proyecto:** DistriRapido · EcoRuta Huancayo — Plataforma web con Algoritmo Genético para optimizar rutas sostenibles de última milla en Huancayo (clave HGR en Jira)
 - **Fecha de Corte:** 2026-12-02 (periodo actual: 2026-11-08 a 2026-12-02; periodo anterior: hasta el cierre del Sprint 3, 2026-11-07)
 - **Versión:** 1.0.0
 
@@ -47,3 +47,4 @@
 | V_1_0_0 (actualización) | 2026-12-03 | Costos del periodo con las horas del equipo; causa de US-012 confirmada por el equipo; responsable del cierre de HGR-43. |
 | V_1_0_0 (actualización) | 2026-12-03 | HGR-43 cerrada en Jira el 2026-12-03. |
 | V_1_0_0 (actualización) | 2026-12-03 | Video del proyecto entregado el 2026-12-03. |
+| V_1_0_0 (actualización) | 2026-12-04 | Nombre del proyecto unificado: DistriRapido · EcoRuta Huancayo. |

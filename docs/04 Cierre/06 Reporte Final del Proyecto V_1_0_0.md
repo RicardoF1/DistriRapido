@@ -2,7 +2,7 @@
 
 # Reporte Final del Proyecto (Final Project Report)
 
-- **Proyecto:** Huancayo GreenRoute Logistics (HGR) — sistema DistriRapido | **Fecha de Cierre:** 2026-12-04 (evaluación final prevista; datos al corte del 2026-12-02; datos del equipo validados el 2026-12-03) | **Versión:** 1.0.0
+- **Proyecto:** DistriRapido · EcoRuta Huancayo (clave HGR en Jira) | **Fecha de Cierre:** 2026-12-04 (evaluación final prevista; datos al corte del 2026-12-02; datos del equipo validados el 2026-12-03) | **Versión:** 1.0.0
 
 ## 1. Descripción General del Proyecto
 
@@ -26,7 +26,7 @@ Según el [Acta de Constitución](../01%20Inicio/02.%20Acta%20de%20Constituci%C3
 | Reducir la distancia ≥ 15 % y ≥ 90 % de entregas en ventana | No medido | Sin pruebas con esa métrica en el repositorio |
 | Modo conductor PWA | Cumplido en parte | Panel web del conductor (US-016 a US-018); no es una PWA instalable |
 
-El [Acta de Constitución](../01%20Inicio/02.%20Acta%20de%20Constituci%C3%B3n%20V_1_0_0.md) se mantiene en su versión vigente. Las variaciones frente a sus objetivos y criterios se registran en esta tabla y en el resto de este reporte; no consta un cambio de alcance aprobado.
+El cambio de alcance (Algoritmo Genético como mejora futura) y las demás variaciones frente a la línea base se registraron al cierre en el [Acta de Constitución V_1_1_0](../01%20Inicio/02.%20Acta%20de%20Constituci%C3%B3n%20V_1_1_0.md), sección 24, junto con las fechas reales de los hitos. Durante el proyecto no se aprobó un cambio de alcance; queda sujeto a la aceptación del docente en la evaluación final.
 
 - **Variaciones, causas y su impacto:**
   - *Trabajo adaptativo:* 105 de 118 SP integrados (89.0 %). US-012 (13 SP) no se cumplió: según el equipo, se priorizó OSRM como alternativa funcional por la complejidad del algoritmo genético y el tiempo disponible; el algoritmo queda como mejora futura. Se añadió US-024 (5 SP).
@@ -78,10 +78,10 @@ Las fechas reales de las épicas son las de la última integración en `main` de
 
 ## 4. Evaluación del Éxito y Cierre
 
-- **Satisfacción de los interesados (Stakeholders):** la SUS (72,0; n = 10) se aplicó a personas cercanas al equipo, no a usuarios operativos. El equipo aceptó el PMV desplegado en la reunión de cierre (2026-12-03, de 14:00 a 14:20, Google Meet, 5 integrantes). No consta una aceptación formal de DistriRápido S.A.C.
+- **Satisfacción de los interesados (Stakeholders):** la SUS (72,0; n = 10) se aplicó el 2026-11-19 a 7 participantes con perfil Operador / Administrador y 3 con perfil Conductor, sobre la aplicación desplegada en Render. El equipo aceptó el PMV desplegado en la reunión de cierre (2026-12-03, de 14:00 a 14:20, Google Meet, 5 integrantes). No consta una aceptación formal de DistriRápido S.A.C.
 - **Satisfacción y reconocimiento del equipo:** satisfacción final media de 4.6 sobre 5: Clinton Janampa 5 (solución tecnológica y aprendizaje), Rosalyn Rupay 5 (trabajo colaborativo y resultados), Ricardo Flores 4 (lo implementado, con oportunidades de mejora), José Albornoz 4 (resultados e integración de componentes) y Carlos Véliz 5 (aprendizaje y objetivos principales). El ánimo cerró en 4.8 de media ([Mood Chart](05%20Radiadores%20de%20Informaci%C3%B3n%20V_1_0_0.md)). Datos validados por el equipo el 2026-12-03.
 - **Video del proyecto:** entregable cumplido el 2026-12-03. Es un MP4 HD (1280 × 720) de 5:02, con un elevator pitch y una demostración funcional, guardado en [`docs/05 Video proyecto`](../05%20Video%20proyecto/README.md).
-- **Transición operativa y cierre administrativo:** el despliegue es automático desde `main`, con [guía de despliegue](../otros/despliegue/Despliegue%20en%20Render%20V_1_1_0.md). HGR-43 se cerró en Jira el 2026-12-03, por Clinton Janampa. Quedan por cerrar las épicas EP-03 a EP-06, abiertas al 2026-12-02, y por publicar la versión `v1.0.0-MVP`; el repositorio no tiene tags ni releases.
+- **Transición operativa y cierre administrativo:** el despliegue es automático desde `main`, con [guía de despliegue](../otros/despliegue/Despliegue%20en%20Render%20V_1_1_0.md). HGR-43 se cerró en Jira el 2026-12-03, por Clinton Janampa. La versión `v1.0.0-MVP` se etiquetó en GitHub el 2026-12-04. Quedan por cerrar en Jira las épicas EP-03 a EP-06, abiertas al 2026-12-02.
 
 ---
 
@@ -91,3 +91,4 @@ Las fechas reales de las épicas son las de la última integración en `main` de
 | V_1_0_0 (actualización) | 2026-12-03 | Costo final real, satisfacción, reunión de cierre, aceptación del PMV por el equipo y referencia al Acta vigente; causa de US-012 y sesión SUS confirmadas por el equipo. |
 | V_1_0_0 (actualización) | 2026-12-03 | HGR-43 cerrada en Jira el 2026-12-03. |
 | V_1_0_0 (actualización) | 2026-12-03 | Video del proyecto como entregable cumplido. |
+| V_1_0_0 (actualización) | 2026-12-04 | Cambio de alcance registrado en el Acta V_1_1_0; descripción de la muestra SUS según su informe; tag `v1.0.0-MVP`; nombre del proyecto unificado. |

@@ -2,7 +2,7 @@
 
 # Tableros de Control Híbridos (Hybrid Dashboards)
 
-- **Proyecto:** Huancayo GreenRoute Logistics (HGR) — sistema DistriRapido | **Frecuencia de Actualización:** por cierre de sprint; este tablero es el corte final del 2026-12-02 | **Versión:** 1.0.0
+- **Proyecto:** DistriRapido · EcoRuta Huancayo (clave HGR en Jira) | **Frecuencia de Actualización:** por cierre de sprint; este tablero es el corte final del 2026-12-02 | **Versión:** 1.0.0
 
 ## 1. Justificación de Métricas (Principio Less is More)
 
@@ -62,3 +62,4 @@
 | V_1_0_0 | 2026-12-02 | Versión inicial. |
 | V_1_0_0 (actualización) | 2026-12-03 | Semáforo de costo, línea de AC y gráfico de burbujas SPI frente a CPI con las horas del equipo; versión desplegada `60085ed`. |
 | V_1_0_0 (actualización) | 2026-12-03 | Observación de EP-03: alternativa operativa en producción y algoritmo genético como mejora futura. |
+| V_1_0_0 (actualización) | 2026-12-04 | Nombre del proyecto unificado: DistriRapido · EcoRuta Huancayo. |

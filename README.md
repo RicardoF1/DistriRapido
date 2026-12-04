@@ -169,7 +169,7 @@ Se conservan los trece tipos de documento, sus nombres y sus versiones. Las fuen
 | Tipo de documento | Referencia documental vigente* | Antecedentes |
 |---|---|---|
 | 01. Selección del enfoque del proyecto | [V_1_0_0](docs/01%20Inicio/01.%20Selecci%C3%B3n%20del%20enfoque%20del%20proyecto%20V_1_0_0.md) | Sin versión anterior adicional |
-| 02. Acta de Constitución | [V_1_0_0](docs/01%20Inicio/02.%20Acta%20de%20Constituci%C3%B3n%20V_1_0_0.md) | Sin versión anterior adicional |
+| 02. Acta de Constitución | [V_1_1_0](docs/01%20Inicio/02.%20Acta%20de%20Constituci%C3%B3n%20V_1_1_0.md) | [V_1_0_0](docs/01%20Inicio/02.%20Acta%20de%20Constituci%C3%B3n%20V_1_0_0.md) |
 | 03. Declaración de la visión | [V_1_0_0](docs/01%20Inicio/03.%20Declaraci%C3%B3n%20de%20la%20visi%C3%B3n%20V_1_0_0.md) | Sin versión anterior adicional |
 | 04. Registro de supuestos y restricciones | [V_1_0_0](docs/01%20Inicio/04.%20Registro%20de%20supuestos%20y%20restricciones%20V_1_0_0.md) | Sin versión anterior adicional |
 | 05. Registro de interesados | [V_1_0_0](docs/01%20Inicio/05.%20Registro%20de%20interesados%20V_1_0_0.md) | Sin versión anterior adicional |
@@ -186,12 +186,12 @@ Se conservan los trece tipos de documento, sus nombres y sus versiones. Las fuen
 
 ## Fase 02: Planificación del Proyecto
 
-Los cuatro informes están en `docs/02 Planificación/`, con las cinco capturas originales de Jira. Tres se actualizaron al cierre y conservan su versión anterior:
+Los cuatro informes están en `docs/02 Planificación/`, con las cinco capturas originales de Jira. Los cuatro se actualizaron al cierre y conservan su versión anterior:
 
 - [01 Transformando a ágil V_1_1_0](docs/02%20Planificaci%C3%B3n/01%20Transformando%20a%20%C3%A1gil%20V_1_1_0.md) · antecedente: [V_1_0_0](docs/02%20Planificaci%C3%B3n/01%20Transformando%20a%20%C3%A1gil%20V_1_0_0.md)
 - [02 Artefactos Jira V_1_1_0](docs/02%20Planificaci%C3%B3n/02%20Artefactos%20Jira%20V_1_1_0.md) · antecedente: [V_1_0_0](docs/02%20Planificaci%C3%B3n/02%20Artefactos%20Jira%20V_1_0_0.md)
 - [03 Registro de riesgos V_1_1_0](docs/02%20Planificaci%C3%B3n/03%20Registro%20de%20riesgos%20V_1_1_0.md) · antecedente: [V_1_0_0](docs/02%20Planificaci%C3%B3n/03%20Registro%20de%20riesgos%20V_1_0_0.md)
-- [04 Presupuesto del proyecto V_1_0_0](docs/02%20Planificaci%C3%B3n/04%20Presupuesto%20del%20proyecto%20V_1_0_0.md)
+- [04 Presupuesto del proyecto V_1_1_0](docs/02%20Planificaci%C3%B3n/04%20Presupuesto%20del%20proyecto%20V_1_1_0.md) · antecedente: [V_1_0_0](docs/02%20Planificaci%C3%B3n/04%20Presupuesto%20del%20proyecto%20V_1_0_0.md)
 
 ## Fase 03: Implementación del Proyecto
 

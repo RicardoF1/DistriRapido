@@ -2,7 +2,7 @@
 
 # Radiadores de Información (Information Radiators)
 
-- **Proyecto:** Huancayo GreenRoute Logistics (HGR) — sistema DistriRapido | **Marco Ágil Utilizado:** Scrum, con tablero en Jira, dentro de un enfoque híbrido con predominio adaptativo | **Versión:** 1.0.0
+- **Proyecto:** DistriRapido · EcoRuta Huancayo (clave HGR en Jira) | **Marco Ágil Utilizado:** Scrum, con tablero en Jira, dentro de un enfoque híbrido con predominio adaptativo | **Versión:** 1.0.0
 
 ## 1. Burndown Chart (Trabajo Restante)
 
@@ -99,3 +99,4 @@ No se midió el estado de ánimo durante los sprints. Los valores son una estima
 | V_1_0_0 | 2026-12-02 | Versión inicial. |
 | V_1_0_0 (actualización) | 2026-12-03 | Mood chart y retrospectiva final con las respuestas del equipo (03/12), con imagen de la tabla. |
 | V_1_0_0 (actualización) | 2026-12-04 | Sección 1.1: capturas reales del burndown de Jira de los Sprints 1 a 4, con burndown y burnup reconstruidos con las fechas de integración en `main`. En `burndown.svg` y `burnup.svg`, US-018 y US-019 pasan al 12/11 (PR #16). Análisis de alcance actualizado con las fechas de US-024 y el cierre de HGR-43. |
+| V_1_0_0 (actualización) | 2026-12-04 | Nombre del proyecto unificado: DistriRapido · EcoRuta Huancayo. |

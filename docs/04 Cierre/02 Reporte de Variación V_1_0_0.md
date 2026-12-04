@@ -2,7 +2,7 @@
 
 # Reporte de Variación (Variance Report)
 
-- **Proyecto:** Huancayo GreenRoute Logistics (HGR) — sistema DistriRapido | **Periodo Reportado:** 2026-09-11 a 2026-12-02 | **Fecha de Corte:** 2026-12-02 | **Versión:** 1.0.0
+- **Proyecto:** DistriRapido · EcoRuta Huancayo (clave HGR en Jira) | **Periodo Reportado:** 2026-09-11 a 2026-12-02 | **Fecha de Corte:** 2026-12-02 | **Versión:** 1.0.0
 
 ## 1. Variación de Cronograma
 
@@ -54,3 +54,4 @@
 | V_1_0_0 | 2026-12-02 | Versión inicial. |
 | V_1_0_0 (actualización) | 2026-12-03 | Variación de costo con las horas del equipo; causa de US-012 y sesión SUS confirmadas por el equipo. |
 | V_1_0_0 (actualización) | 2026-12-03 | HGR-43 cerrada en Jira el 2026-12-03 (hallazgo V-06). |
+| V_1_0_0 (actualización) | 2026-12-04 | Nombre del proyecto unificado: DistriRapido · EcoRuta Huancayo. |
