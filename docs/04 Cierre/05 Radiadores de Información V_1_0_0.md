@@ -10,13 +10,51 @@
 
 **Análisis de velocidad y tasa de finalización:** la velocidad según Jira fue de 21, 18, 23 y 30 SP (media 23). Según Jira no queda trabajo; según `main` quedan 13 SP (US-012).
 
-**Limitación:** el gráfico se reconstruyó con las fechas de resolución de Jira y las de integración en Git. Las historias se cerraron en bloque, por lo que las líneas bajan en escalones y no muestran el avance diario.
+**Limitación:** el gráfico se reconstruyó con las fechas de resolución de Jira y las de integración en Git. Las historias se cerraron en bloque, por lo que las líneas bajan en escalones y no muestran el avance diario. La línea de `main` usa la fecha de fusión de cada PR en `main`, en hora de Lima; US-018 y US-019 se integraron el 12/11 con el [PR #16](https://github.com/RicardoF1/DistriRapido/pull/16).
+
+### 1.1 Burndown por sprint: registro en Jira frente a avance real
+
+Para cada sprint se muestran dos evidencias: la **captura real** del informe «Gráfica de trabajo pendiente en el sprint» de Jira (tomada el 2026-12-04, estimación en puntos de historia) y el **burndown y burnup reconstruidos** con la fecha en que cada historia se integró en `main`. En los gráficos reconstruidos, la línea azul es el avance real en `main`, la naranja el registro en Jira y la gris discontinua la línea ideal. El contraste explica los hallazgos V-02 a V-04 del [Reporte de Variación](02%20Reporte%20de%20Variaci%C3%B3n%20V_1_0_0.md).
+
+#### Sprint 1 (11/09 – 25/09, 21 SP)
+
+![Burndown de Jira, Sprint 1](img/jira-burndown-sprint-1.jpg)
+
+![Avance real del Sprint 1](img/avance-real-sprint-1.png)
+
+En Jira la línea empieza en 0 y sube a 21 SP el 13/09, cuando se estimaron las historias ya iniciado el sprint; por eso no hay línea guía útil. Queda plana hasta después del fin planificado y baja el 01/10 y el 02/10. El código confirma el retraso: US-001 a US-005 llegaron a `main` el 02/10 con el [PR #2](https://github.com/RicardoF1/DistriRapido/pull/2), una semana después del fin planificado.
+
+#### Sprint 2 (07/10 – 14/10, 18 SP)
+
+![Burndown de Jira, Sprint 2](img/jira-burndown-sprint-2.jpg)
+
+![Avance real del Sprint 2](img/avance-real-sprint-2.png)
+
+Jira y el código coinciden: los 18 SP se completaron el 09/10, tercer día del sprint (PR #5, #6 y #7), y el sprint se cerró ese mismo día. Los picos verticales de la captura de Jira (hasta 26 SP) son historias reabiertas, añadidas y retiradas del sprint en minutos durante la reorganización del tablero del 09/10.
+
+#### Sprint 3 (15/10 – 07/11, 23 SP)
+
+![Burndown de Jira, Sprint 3](img/jira-burndown-sprint-3.jpg)
+
+![Avance real del Sprint 3](img/avance-real-sprint-3.png)
+
+Es el caso más claro de cierre en bloque. En Jira el trabajo restante queda en 23 SP todo el sprint y cae a 0 el 07/11, en un minuto. En el código, US-013 a US-017 llegaron a `main` el 30/10 (PR #9, #11 y #12), ocho días antes; la interfaz de asignación de US-015 se completó el 06/11 (`7745ef3`). Durante una semana Jira no reflejó 23 SP terminados.
+
+#### Sprint 4 (09/11 – 20/11, 30 SP)
+
+![Burndown de Jira, Sprint 4](img/jira-burndown-sprint-4.jpg)
+
+![Avance real del Sprint 4](img/avance-real-sprint-4.png)
+
+En Jira la línea está en 0 casi todo el sprint porque las historias se añadieron después de iniciado: HGR-37 a HGR-40 el 18/11, con alta y cierre en el mismo minuto (pico de 20 SP), y HGR-41 y HGR-42 el 20/11 (pico de 10 SP). Sin alcance al inicio, Jira no dibuja línea guía. La marca de 5 SP posterior al fin corresponde a la corrección del 30/11: HGR-43 se registró con 5 SP y volvió al backlog antes del cierre administrativo del sprint. En el código el avance fue escalonado: US-018 y US-019 llegaron a `main` el 12/11 (PR #16), US-020 y US-021 el 18/11 (PR #22) y US-022 y US-023 el 19/11 (PR #31).
+
+**Conclusión:** salvo en el Sprint 2, el burndown de Jira no sirvió como radiador diario, porque las historias se movieron a Finalizada al cierre y no al integrarse. El avance real existió y fue más temprano o más escalonado de lo que muestra Jira. Lección para futuros proyectos: estimar las historias antes de iniciar el sprint y moverlas en Jira al fusionar su PR.
 
 ## 2. Burnup Chart (Trabajo Completado y Cambios de Alcance)
 
 ![Burnup Chart](img/burnup.svg)
 
-**Análisis de crecimiento de alcance vs. trabajo aceptado:** el alcance creció de 118 a 123 SP el 2026-11-07, con US-024. `main` contiene 110 SP y Jira da por finalizados 118, con US-012 incluida y US-024 no.
+**Análisis de crecimiento de alcance vs. trabajo aceptado:** el alcance creció de 118 a 123 SP con US-024 (HGR-43), creada en Jira el 2026-11-07 como deuda del Sprint 3; sus 5 SP se registraron el 2026-11-30 y la historia se integró en `main` el 2026-12-01 ([PR #38](https://github.com/RicardoF1/DistriRapido/pull/38)). Al corte del 2026-12-02, `main` contiene 110 SP y Jira daba por finalizados 118, con US-012 incluida y US-024 no. Desde el cierre de HGR-43 en Jira, el 2026-12-03, Jira suma 123 SP finalizados, mientras que `main` respalda 110: la diferencia son los 13 SP de US-012.
 
 Captura real del informe de Jira del Sprint 3, añadida al repositorio el 2026-11-07: el trabajo completado se mantiene en 0 hasta el 07/11 a las 22:31 y sube a 23 SP en un minuto. Confirma el cierre en bloque.
 
@@ -60,3 +98,4 @@ No se midió el estado de ánimo durante los sprints. Los valores son una estima
 |---|---|---|
 | V_1_0_0 | 2026-12-02 | Versión inicial. |
 | V_1_0_0 (actualización) | 2026-12-03 | Mood chart y retrospectiva final con las respuestas del equipo (03/12), con imagen de la tabla. |
+| V_1_0_0 (actualización) | 2026-12-04 | Sección 1.1: capturas reales del burndown de Jira de los Sprints 1 a 4, con burndown y burnup reconstruidos con las fechas de integración en `main`. En `burndown.svg` y `burnup.svg`, US-018 y US-019 pasan al 12/11 (PR #16). Análisis de alcance actualizado con las fechas de US-024 y el cierre de HGR-43. |
